@@ -7,3 +7,9 @@
 *.out
 build.log
 __pycache__/
+
+# Raw files over 50 MB: not committed; URL, date and SHA-256 in data/raw/download_log.csv
+# and DATA_SHA256SUMS.txt; copies go to the Zenodo data record.
+data/raw/ram/RAMLDB_v4.66.zip
+data/raw/stecf/stecf_25-07_data.zip
+*.part

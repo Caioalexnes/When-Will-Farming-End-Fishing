@@ -1,2 +1,5 @@
-# SHA-256 checksums of every data file, one per line: <checksum>  <path>
-# No data file has been downloaded yet; the pre-analysis plan is deposited first.
+# SHA-256 of every raw data file (sha256sum format).
+143cc510e6132a87aabf6f387833b9e2808e0377efb58207972483b486276271  data/raw/fao/Aquaculture_2026.1.0.zip
+f2f87586fedbd571d717bcd790b97bd36064cebda4eabac4a00fdd6d3b96f6e4  data/raw/fao/Capture_2026.1.0.zip
+6d491437f1c1126471bab5bb05eed16a843f90baba96d268c1fea98df2c378d7  data/raw/ram/RAMLDB_v4.66.zip
+3d7b5b5a33fd99b810384209fbd1f1a82c97336a75b2a0251e31be6a03023071  data/raw/stecf/stecf_25-07_data.zip
