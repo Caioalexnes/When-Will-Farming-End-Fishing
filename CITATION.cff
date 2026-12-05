@@ -1,8 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this code or plan, please cite it as below."
 title: "When Will Farming End Fishing? The Cost Crossing between Farmed and Wild Fish: Code, Data and Pre-Analysis Plan"
-version: "0.1"
-date-released: 2026-12-04
+version: "pap-v1.0"
+date-released: 2026-12-05
+doi: "10.5281/zenodo.24853134"
 authors:
   - family-names: Cunha
     given-names: "Caio A. F."

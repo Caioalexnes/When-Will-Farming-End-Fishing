@@ -18,7 +18,7 @@ measured, with and without the rent of scarce farming space.
 | Stage | State |
 |---|---|
 | Paper draft | `paper/`, results pending |
-| Pre-analysis plan | `pap/fishing_pap.tex`, version 1.0, to be deposited on Zenodo before any species-level data are downloaded |
+| Pre-analysis plan | `pap/fishing_pap.tex`, version 1.0, deposited on Zenodo ([doi:10.5281/zenodo.24853134](https://doi.org/10.5281/zenodo.24853134)) and frozen in the tag `pap-v1.0`, before any species-level data were downloaded |
 | Data | not yet downloaded; sources and licenses in `data/README.md` |
 | Code | not yet written; order of the scripts in `code/README.md` |
 
@@ -34,5 +34,6 @@ The design is predictive. The dates are projections under stated assumptions, no
 
 ## License
 
-Code under the MIT License. Text of the paper and of the plan: all rights reserved by the author until
-publication. Each data file keeps the license of its source, listed in `data/README.md`.
+Code under the MIT License. Text of the plan and of the paper draft: Creative Commons Attribution 4.0
+International (CC BY 4.0), as in the Zenodo record. Each data file keeps the license of its source, listed in
+`data/README.md`.
