@@ -1,0 +1,158 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage[authoryear,round]{natbib}
+\setlist{itemsep=2pt,topsep=4pt}
+\newcommand{\cmin}{\underline{c}_C}
+\newcommand{\pending}[1]{\textcolor{red!70!black}{[\textbf{Pending:} #1]}}
+
+\title{When Will Farming End Fishing?\\ The Cost Crossing between Farmed and Wild Fish\\[6pt]
+\large Pre-Analysis Plan}
+\author{Caio A. F. Cunha\\ \small Independent researcher, ORCID 0009-0008-2153-901X}
+\date{Version 1.0 \quad December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent This plan specifies, before any species-level data are downloaded, how the paper ``When Will Farming End Fishing?'' will project the dates at which farming displaces the commercial capture of each farmable species, and how it will test the patterns its model implies. The design is predictive. For each species that meets an inclusion rule fixed here, the paper estimates a learning curve for the price of the farmed product, measures the minimum cost of capture as today's cost per tonne times the depletion ratio of the stock, and solves for two dates: the year capture starts to retreat and the year it ends. Each date is reported with and without subsidies and, where it can be measured, with and without the rent of scarce farming space. Three predictions about prices, effort and subsidies are tested as associations, and a fourth, the strong hypothesis, is given a verdict rule. The plan fixes the variables, the estimators, the scenarios and the rules of interpretation.
+\end{abstract}
+
+\section{Purpose and status of this plan}
+
+This document pre-specifies the analysis of the paper ``When Will Farming End Fishing?'', whose draft is in the folder \texttt{paper/} of the same repository. It will be deposited on Zenodo, and its text will be frozen in a tagged commit of the public repository before any species-level series is downloaded. Implementation details that this plan leaves open will be fixed in dated files in the folder \texttt{pap/} before each stage is run. Any deviation will be listed in the paper, with its date and its reason.
+
+\paragraph{What the author had seen before writing the plan.}
+\begin{enumerate}[label=(\alph*)]
+\item Aggregate statistics of world capture and aquaculture production \citep{fao2024,fao2026}.
+\item The published studies cited in the paper, including the evidence that farmed and wild salmon trade in one market \citep{asche1999,valderrama2010}. This evidence suggested the first prediction (P1). Salmon is therefore excluded from the registered test of P1 and reported separately, as the case that motivated it.
+\item The published results of Norway's auctions of salmon farming capacity, 2018 to 2026. They bear on the companion paper, not on the predictions of this plan.
+\item The descriptions, coverage and licenses of the sources in Table~\ref{tab:fontes}, but none of their species-level series.
+\end{enumerate}
+
+\section{Question and design}
+
+The question is when, species by species, farming makes the commercial capture of a farmable species unprofitable. The design is predictive. The estimands are two dates for each species $j$:
+\begin{itemize}
+\item $t^{*}_j$, the first year in which the price of the farmed product, plus the wild premium, is at or below the current cost of capture net of subsidies;
+\item $t^{**}_j$, the first year in which it is at or below the minimum cost of capture, the cost from an unfished stock, net of subsidies.
+\end{itemize}
+These dates are projections under the assumptions of each scenario. They are not causal effects of farming, of subsidies or of property rights. The tests of P1 to P3 are associations between observed variables.
+
+\section{Model}
+
+The model is in Section~3.2 of the paper. The parts that the estimation uses are four. The cost of catching a tonne is $c_C(X)=w/(qX)$, so the minimum cost of capture is
+\begin{equation}\label{eq:cmin}
+\cmin = c_C(X_t)\,\frac{X_t}{K}.
+\end{equation}
+The price of farmed fish is its cost plus the rent of scarce farming space, $p_A = c_A + \rho$. Capture retreats from $t^{*}$, when $p_A + \pi = c_C(X_t) - s$, and ends at $t^{**}$, when
+\begin{equation}\label{eq:exit}
+p_A + \pi + s = \cmin ,
+\end{equation}
+where $\pi$ is the premium paid for wild fish and $s$ the subsidy per tonne landed. The price of the farmed product follows a learning curve,
+\begin{equation}\label{eq:learning}
+\log y_{jt} = a_j - b_j \log Q_{jt} + \theta_j \log P_{Ft} + \varepsilon_{jt},
+\end{equation}
+where $y$ is the price $p_A$ or, where it is published, the cost $c_A$; $Q$ is cumulative world farmed output of the species; and $P_F$ the real price of fishmeal.
+
+\section{Inclusion rule}\label{sec:regra}
+
+A species enters if it meets all of the following:
+\begin{enumerate}[label=(\roman*)]
+\item its full life cycle is closed in commercial farming, so that farms do not depend on wild juveniles, as documented in the FAO Cultured Aquatic Species fact sheets or in peer-reviewed literature;
+\item FAO reports farmed production of the species in at least 15 years, with value, so that the farmed price exists for at least 10 years;
+\item a public source reports the costs and landings of a fleet segment for which the species makes up at least 50\% of the value landed, for at least 3 years;
+\item a stock assessment in the RAM Legacy database gives, for a stock fished by that segment, the biomass relative to unfished biomass or to the biomass at maximum sustainable yield;
+\item the licenses of the sources in (ii) to (iv) allow their use in figures.
+\end{enumerate}
+The likely candidates are Atlantic salmon, Atlantic cod, European seabass and shrimp. The rule is applied to every species in the FAO list of farmed species, in the order of farmed production in the latest year, and the outcome of each criterion for each species is recorded in a dated file before any series is related to another. A species that fails a criterion is listed with the reason. No species is added or removed by judgment.
+
+\section{Data and variables}\label{sec:dados}
+
+\begin{table}[h]
+\centering
+\caption{Sources}\label{tab:fontes}
+\footnotesize
+\begin{tabular}{p{4.2cm}p{4.6cm}p{2.4cm}p{2.6cm}}
+\toprule
+Series & Source & Variable & License \\
+\midrule
+Farmed and capture production, value of farmed output, by species & FAO, FishStatJ & $Q$, $p_A$, shares & CC BY 4.0 \\
+Price and cost per kg of farmed salmon, Norway & Directorate of Fisheries \citep{fiskeridir_laks} & $c_A$, $\rho$ & to verify \\
+Costs, landings, prices and days at sea by fleet segment, EU & Annual Economic Report on the EU fishing fleet \citep{stecf2025} & $c_C$, wild price, effort & CC BY 4.0 \\
+Costs and earnings of the fleet, Norway & Directorate of Fisheries & $c_C$ & to verify \\
+Ex-vessel prices, United States & NOAA Fisheries & wild price & to verify \\
+Stock status & RAM Legacy database \citep{ricard2012} & $X_t/K$ & CC BY 4.0 \\
+Fisheries subsidies by country & \citet{sumaila2019} & $s$ & to verify \\
+Fishmeal price & World Bank commodity prices & $P_F$ & to verify \\
+Consumer price index, United States & Bureau of Labor Statistics & deflator & to verify \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All values are converted to US dollars at annual average exchange rates and deflated to 2024 dollars by the US consumer price index. The variables are defined as follows.
+
+\begin{itemize}
+\item $Q_{jt}$: cumulative world farmed production of species $j$, in tonnes, from 1950.
+\item $p_{A,jt}$: value divided by quantity of world farmed production of $j$.
+\item $c_{A,t}$ and $\rho_t$ (salmon only): cost per kg produced and sales price per kg minus cost per kg, from the Norwegian profitability survey.
+\item $c_C(X_t)$: total costs of the qualifying fleet segments, including depreciation and the cost of labor, divided by their landings of $j$; mean of the last three available years. Subsidies are not deducted from costs.
+\item $X_t/K$: biomass relative to unfished biomass where the assessment reports it; otherwise half the biomass relative to the biomass at maximum sustainable yield, which equals $X/K$ under the logistic model of the paper. Mean of the last three years; if several stocks qualify, weighted by catch.
+\item $s$: capacity-enhancing subsidies of the flag country divided by its landings, from \citet{sumaila2019}. All subsidies, in a sensitivity analysis.
+\item $\pi$: median over the last five years of the wild price minus the farmed price, same species and product form. It may be negative.
+\end{itemize}
+
+\section{Estimation}\label{sec:estimacao}
+
+\subsection{Learning curve}
+Equation~\eqref{eq:learning} is estimated by least squares on annual data for each species, with Newey--West standard errors \citep{neweywest1987}. A single break in $a_j$ and $b_j$ at an unknown year is tested with the sup-Wald test of \citet{andrews1993}, with 15\% trimming. If the break is significant at 5\%, the projection uses the regime after the break. For salmon, the curve is estimated twice, on the price and on the cost.
+
+\subsection{Projection}
+Farmed production of each species is projected from the linear trend of its logarithm over the last ten years, and cumulated into $Q$. The real fishmeal price is held at its mean of the last five years. The rent $\rho$ of salmon is projected in two scenarios: held at its mean of the last five years, and zero. For species whose curve is estimated on the price, the rent is part of the price and is not projected apart.
+
+\subsection{Dates}
+$t^{*}_j$ is the first year in which the projected $p_A+\pi \le c_C(X_t)-s$; if this already holds in the observed data, $t^{*}_j$ is the first observed year in which it held. $t^{**}_j$ is the first year in which the projected $p_A+\pi \le \cmin - s$. The horizon is 2100; a date beyond it is reported as ``no crossing by 2100''.
+
+\subsection{Uncertainty}
+The plan draws 1,000 times from the estimated joint distribution of the learning-curve coefficients and of the production trend, with the seed 20261204, and reports the median date and the 5th and 95th percentiles, with the share of draws without a crossing by 2100. The minimum cost of capture is held at its estimate in the main results and varied by $\pm 25\%$ in a sensitivity analysis.
+
+\subsection{Scenarios}
+Each date is reported in four scenarios: with and without subsidies, and, for salmon, with and without the rent of space.
+
+\section{Predictions and tests}\label{sec:hipoteses}
+
+\begin{description}[leftmargin=0pt]
+\item[P1. The farmer sets the price.] For each qualifying species other than salmon in which farming exceeds half of total production in the latest year, the log real wild price and the log real farmed price are tested for cointegration by the method of \citet{englegranger1987}. P1 holds for a species if the residuals reject a unit root at 5\% and the long-run slope is positive. P1 is supported if it holds for a majority of these species and refuted if it fails for a majority.
+\item[P2. Effort retreats.] For each species whose $t^{*}$ falls inside the observed data, the mean annual log change in days at sea of the qualifying fleet segments is compared between the five years before and the five years after $t^{*}$. P2 holds if the change after is lower. Species whose $t^{*}$ lies in the future are reported as not yet testable.
+\item[P3. Subsidized fleets leave last.] Across the segments of P2, the change in days at sea after $t^{*}$ is regressed on the subsidy per tonne of the flag country. P3 holds if the slope is positive and its 90\% interval excludes zero.
+\item[P4. Strong hypothesis.] P4 is refuted if, for a qualifying species, a fleet segment earns a profit excluding subsidies, at the farmed price plus $\pi$, in a year after $p_A$ fell below $\cmin$. If no species has crossed $t^{**}$ in the observed data, P4 is reported as not yet testable, with the projected dates.
+\end{description}
+
+\section{Robustness}\label{sec:robustez}
+
+The main results are repeated with: the learning curve without the break; operating costs only in $c_C$; the biomass at maximum sustainable yield in place of unfished biomass wherever both exist; half the projected production growth; and the euro area consumer price index as deflator for European series. Results that change sign or move a date by more than ten years under any of these are flagged in the paper.
+
+\section{Interpretation rules}
+
+\begin{itemize}
+\item The dates are projections. The paper does not describe them as forecasts of what will happen under other policies.
+\item A date whose 90\% interval extends beyond 2100 is reported with that interval, and the paper does not describe capture of that species as ending.
+\item The tests of P1 to P3 are associations. The paper does not describe them as effects.
+\item Salmon results for P1 are reported apart from the registered test. Analyses not in this plan are reported in a separate section, as exploratory.
+\end{itemize}
+
+\section{Software and reproducibility}
+
+Python 3 with numpy, pandas, scipy and statsmodels. The repository holds the download script with the source of every file, the data files with their dates and their SHA-256 checksums, and numbered scripts that reproduce every number. Copies of the raw data files whose licenses allow redistribution will be deposited on Zenodo. \pending{repository link and Zenodo DOI after the deposit.}
+
+\bibliographystyle{plainnat}
+\bibliography{../paper/references}
+
+\end{document}

@@ -1,0 +1,2 @@
+# SHA-256 checksums of every data file, one per line: <checksum>  <path>
+# No data file has been downloaded yet; the pre-analysis plan is deposited first.

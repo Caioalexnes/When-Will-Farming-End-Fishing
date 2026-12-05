@@ -1,0 +1,332 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{setspace}
+\usepackage{xcolor}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepackage[hidelinks]{hyperref}
+\usepackage[authoryear,round]{natbib}
+\usepackage[title]{appendix}
+\setlist{itemsep=2pt,topsep=4pt}
+\onehalfspacing
+
+% Marks text that still depends on a calculation or a check.
+% To hide every mark in the final version, replace the definition by \newcommand{\pending}[1]{}
+\newcommand{\pending}[1]{\textcolor{red!70!black}{[\textbf{Pending:} #1]}}
+
+\newtheorem{proposition}{Proposition}
+\newcommand{\cmin}{\underline{c}_C}
+
+\title{When Will Farming End Fishing?\\ The Cost Crossing between Farmed and Wild Fish}
+\author{Caio A. F. Cunha\\ \small Independent researcher, ORCID 0009-0008-2153-901X}
+\date{Draft, December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Humanity still hunts at sea what it has farmed on land for ten thousand years, but the balance is turning: world capture has stayed between 86 and 94 million tonnes a year since the late 1980s, while aquaculture of aquatic animals overtook it in 2022 and reached 103 million tonnes in 2024. This paper asks when, species by species, farming will make commercial capture unprofitable. The paper is predictive. In a standard bioeconomic model in which farmed fish compete with an open-access fishery, capture of a farmable species starts to retreat when farming undercuts the current cost of catching it, and ends when the price of farmed fish undercuts the cost of catching it from an unfished stock, net of subsidies and of any premium paid for wild fish. That threshold equals today's cost per tonne times the stock's depletion ratio, so it can be measured with fleet accounts and stock assessments, and it is the same whether or not the fishery has an owner. Because the price of farmed fish includes the rent of scarce farming space, that scarcity, like subsidies to fishing, postpones the end. With a learning curve for the cost of farming, the condition gives two dates for each species, with and without subsidies. I state four predictions, and the evidence that would refute each, before analyzing the species-level data. The dates are projections under stated assumptions, not causal estimates. \pending{one or two sentences with the results, with and without subsidies.}
+
+\medskip
+\noindent\textbf{Keywords:} aquaculture; capture fisheries; open access; learning curves; fisheries subsidies; projections.\\
+\textbf{JEL:} Q22, Q28, D24.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+Humanity still hunts at sea what it learned to farm on land ten thousand years ago. For how much longer?
+
+On land, hunting gave way to farming over millennia \citep{smith1975,norththomas1977}. At sea, the change is happening within a lifetime: the domestication of marine species has grown exponentially in the last century \citep{duarte2007}. World capture of aquatic animals has stayed between 86 and 94 million tonnes (Mt) a year since the late 1980s \citep{fao2024}, and was 92~Mt in 2024. All the growth in supply since then has come from farming, which overtook capture in 2022 \citep{fao2024} and produced 103~Mt of aquatic animals in 2024, 53\% of the total \citep{fao2026}. Capture is flat, not falling; any prediction of its decline has to start from that fact. Projections to 2050 place most of the future growth in farming at sea \citep{costello2020}.
+
+This paper argues that the end of capture can be dated, species by species. Once farming a species becomes cheaper than catching it, the farmer sets its price, and capture loses rent and market share. Capture retreats when farming undercuts the current cost of catching and ends when the price of farmed fish falls below the cost of catching from an unfished stock, net of subsidies. The subsidy does not decide whether the end comes. It decides how long the end takes. So does the rent of scarce farming space, which keeps the price of farmed fish above its cost.
+
+The paper is predictive. It derives predictions from a model and projects, species by species, the dates at which farming should displace capture. Those dates are projections under the assumptions of each scenario, not causal effects, and the tests of the predictions check patterns that the model implies; they do not estimate the effect of any policy.
+
+The first step of the argument is known. \citet{anderson1985} showed that competitive aquaculture lowers the price of a fish caught under open access, reduces fishing effort and lets the wild stock recover, and \citet{valderrama2010} found that mechanism in the Bristol Bay sockeye fishery. \citet{sala2018} showed that much of the fishing on the high seas survives only because of subsidies, which \citet{sumaila2019} estimated at US\$35.4 billion in 2018, and \citet{asche2013} found that productivity growth in salmon farming has slowed. What this literature does not say is when a given fishery ends, and how much of that date is bought by subsidies.
+
+There are three contributions. First, I derive the condition under which capture of a farmable species ends, not merely retreats, and write it in a form that existing data can measure. Capture ends when the price of farmed fish, plus any premium consumers pay for wild fish, falls below the cost of catching from an unfished stock net of subsidies. Because the cost of a tonne caught is inversely proportional to the stock, that minimum cost equals today's cost per tonne times the ratio between current and unfished biomass.
+
+Second, with a learning curve for the cost of farming, the condition gives two dates for each species: the year capture starts to retreat and the year it ends. Computed with and without subsidies, the two dates measure how many years of fishing the subsidies buy; computed with and without the rent of farming space, how many years the scarcity of that space buys.
+
+Third, I show that the exit condition is the same whether the fishery is under open access or has a single owner. Property in the fishery decides how much fish is left while the fishery lasts and who keeps the rent; it does not decide when the end comes. The property that the transition calls for is property over the space where fish are farmed, the subject of a companion paper.
+
+Section~\ref{sec:literature} reviews the literature and the facts already known. Section~\ref{sec:method} sets out the design, the model, the predictions, the data and the strategy, including what had already been seen when the predictions were written. Section~\ref{sec:results} reports the results. Section~\ref{sec:discussion} discusses what the end of capture implies for the ownership of the sea and the main objections, Section~\ref{sec:limitations} the limitations, and Section~\ref{sec:conclusion} concludes. Appendix~\ref{app:carbon} discusses carbon, which the argument touches but does not depend on.
+
+\section{Literature and background}\label{sec:literature}
+
+\subsection{Open access and the owner}
+
+A resource open to all is exploited until it yields no rent. In an open-access fishery, boats keep entering while fishing pays more than its cost, and stop only when the rent the stock could yield has been spent on effort \citep{gordon1954,hardin1968}. A single owner, by contrast, conserves the stock, because the fish left in the water today are the owner's catch tomorrow \citep{scott1955}.
+
+Since one result of this paper compares the two regimes, I fix the meaning of \emph{owner}. An owner, in this paper, is whoever can delimit a resource, protect it and use it. To delimit is to know where the resource begins and ends: a stretch of water, a stock, a share of the catch. To protect is to keep others from taking what lies inside those limits. To use is to decide what to do with the resource and keep what it yields. Property is the sum of the three powers, and whoever lacks any one of them is not an owner, whether a person, a firm, a cooperative or a community. A fisher under open access uses the sea but cannot protect any part of it. Riverine communities in the Brazilian Amazon that guard their arapaima lakes are owners in this sense; on the Juruá River, guarded lakes held on average 305 arapaimas, against 9 in lakes open to all \citep{campossilva2016}. Property, then, is not the opposite of community, but the opposite of open access \citep{ostrom1990}. At sea, fisheries with transferable catch shares, a property right over a share of the catch, collapse about half as often as others \citep{costello2008}.
+
+\subsection{Farmed fish and the open-access fishery}
+
+The economics of the competition between farmed and wild fish starts with \citet{anderson1985}. In his model, competitive aquaculture lowers the price of a species caught under open access, reduces fishing effort and raises the wild stock; if the stock starts below the level of maximum sustainable yield, the catch even rises. \citet{ye1996} confirmed the result with imperfect substitution between farmed and wild fish. \citet{hannesson2003} added the fishery that supplies feed and showed that, if that fishery is also open to all, aquaculture may move overfishing from edible fish to feed fish.
+
+In the data, farmed and wild salmon trade in one market \citep{asche1999}. As farmed supply grew, the prices of farmed and wild salmon fell together; in Bristol Bay, the largest sockeye fishery in the world, falling prices and margins reduced participation even though entry was already limited \citep{valderrama2010,knapp2007}. On the supply side, hatchery-raised juveniles, better feeds, vaccines and genetic selection cut the cost of farming shrimp, salmon and tilapia \citep{kumar2016}, and salmon farming has followed the path of industrial chicken production \citep{asche2018}. Productivity growth in Norwegian salmon farming slowed between 1996 and 2008, and the scarcity of suitable sites may be the main limit to further growth \citep{asche2013}.
+
+This literature establishes that farming pushes capture back. It does not say when a given fishery ends.
+
+\subsection{What is already known}
+
+Table~\ref{tab:facts} gathers the starting facts, and three patterns matter for the argument.
+
+\begin{table}[t]
+\centering
+\caption{Starting facts}\label{tab:facts}
+\small
+\begin{tabular}{p{4.6cm}p{6.2cm}p{2.9cm}}
+\toprule
+Indicator & Value & Source \\
+\midrule
+World capture of aquatic animals & between 86 and 94 Mt per year since the late 1980s; 92 Mt in 2024 & \citet{fao2024,fao2026} \\
+Aquaculture of aquatic animals & 103 Mt in 2024, 53\% of the total; first above capture in 2022 & \citet{fao2024,fao2026} \\
+Aquaculture including algae & 141 Mt in 2024, worth US\$391 billion & \citet{fao2026} \\
+Farmed aquatic animals from inland waters & 62.6\% in 2022; marine and coastal, 37.4\% & \citet{fao2024} \\
+Landings from biologically sustainable stocks & 72.6\% in 2023 & \citet{fao2026} \\
+Oceanic sharks and rays & abundance $-71\%$ since 1970; relative fishing pressure 18 times higher & \citet{pacoureau2021} \\
+High-seas fishing & unprofitable at current fishing rates: 19\% to 30\% of fishing grounds with subsidies; up to 54\% without subsidies and with the higher estimate of labor costs & \citet{sala2018} \\
+Fisheries subsidies & US\$35.4 billion in 2018, of which US\$22.2 billion increase fishing capacity & \citet{sumaila2019} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{Losses concentrate where nobody owns.} The largest declines are in the large predators of the high seas, which no state may claim and no fleet has reason to conserve \citep{pacoureau2021}. Where management is effective, stocks are on average stable or recovering \citep{hilborn2020}. Under reformed management, global catch and profit would both rise \citep{costello2016}.
+
+\emph{On the high seas, fishing no longer pays for itself.} Even with subsidies and the lowest estimate of labor costs, 19\% of the high-seas fishing grounds cannot be fished profitably at current rates, and 30\% with higher labor costs; without subsidies and with the higher labor costs, the share rises to as much as 54\%. Deep-sea bottom trawling often yields net benefits only because of subsidies \citep{sala2018}. The WTO Agreement on Fisheries Subsidies, in force since September 2025, prohibits some subsidies, including those for fishing overfished stocks and for unregulated fishing on the high seas \citep{wto2022}. What keeps many of these fleets at sea is not fish, but public money.
+
+\emph{The farmer already sets the price of salmon.} The evidence reviewed above shows it for one species. Whether it holds for others is the first prediction of this paper.
+
+\section{Data and method}\label{sec:method}
+
+\subsection{Design}\label{sec:design}
+
+The paper is predictive. Its main analysis projects, for each pair of farmed and wild products, the year capture starts to retreat and the year it ends, with and without subsidies. These are projections under the assumptions of each scenario: the learning curve continues as estimated, feed prices follow the stated path, and the wild premium stays at its estimated level. They are not estimates of the causal effect of farming, of subsidies or of property rights. The secondary analyses test the patterns that the model implies (P1 to P3 below). Those tests are associations between observed variables, and the paper does not read them as causal effects.
+
+\subsection{Model}\label{sec:model}
+
+\paragraph{Setup.} I use the standard model of an open-access fishery \citep{gordon1954} and add competitive aquaculture, as in \citet{anderson1985}. The wild stock $X$ grows logistically and is harvested with effort $E$:
+\begin{equation}\label{eq:stock}
+\dot X = rX\left(1-\frac{X}{K}\right) - qEX ,
+\end{equation}
+where $r$ is the intrinsic growth rate, $K$ the unfished biomass and $q$ the catchability. A unit of effort costs $w$, which includes the normal return to labor and capital, and fishers receive a subsidy $s$ per tonne landed. Because catch per unit of effort is $qX$, the cost of catching a tonne is
+\begin{equation}\label{eq:cc}
+c_C(X) = \frac{w}{qX} .
+\end{equation}
+The cost of catching falls as the stock grows and is lowest when the stock is unfished:
+\begin{equation}\label{eq:cmin}
+\cmin \equiv c_C(K) = \frac{w}{qK} = c_C(X_t)\,\frac{X_t}{K} .
+\end{equation}
+The last equality is what makes the model measurable. The minimum cost of capture is today's cost of a tonne, which fleet accounts report, times the stock's depletion ratio $X_t/K$, which stock assessments report.
+
+Farmers produce at a unit cost $c_A(t)$ and take prices as given. Where suitable farming space is scarce, they also earn a rent $\rho(t)\geq 0$ per tonne on the space they hold, so the price of farmed fish is
+\begin{equation}\label{eq:pa}
+p_A(t) = c_A(t) + \rho(t) ;
+\end{equation}
+where space is not scarce, $\rho=0$. Norway, which caps farming capacity and sells it at auction, is the clearest case of $\rho>0$. Consumers may pay a premium $\pi$ for wild fish, negative if wild fish sell at a discount; with $\pi=0$, farmed and wild fish are perfect substitutes. Whenever farmed output is positive, the price of wild fish is $p_A+\pi$.
+
+\paragraph{Open access.} Boats enter until a unit of effort earns its cost, $(p_A+\pi+s)\,qX = w$. The stock that results is
+\begin{equation}\label{eq:xoa}
+\frac{X^{OA}}{K} = \min\left\{1,\ \frac{\cmin}{p_A+\pi+s}\right\},
+\end{equation}
+and, in the steady state of \eqref{eq:stock}, effort and catch are
+\begin{equation}\label{eq:eoa}
+E^{OA} = \frac{r}{q}\left(1-\frac{X^{OA}}{K}\right), \qquad h^{OA} = rX^{OA}\left(1-\frac{X^{OA}}{K}\right).
+\end{equation}
+
+\begin{proposition}[Retreat]\label{prop:retreat}
+As the price of farmed fish falls, the steady-state stock rises and fishing effort falls. Catch rises while $X^{OA}<K/2$ and falls afterwards.
+\end{proposition}
+
+The proposition restates \citet{anderson1985} and \citet{ye1996}. Figure~\ref{fig:model} shows it. Cheaper farming does not empty the sea; it fills it, because the fishers it pushes out are the ones who were keeping the stock low. A fishery that starts heavily overfished may land more fish for a while after farmed fish take over its market, which is why catch alone cannot test the theory and effort can.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.78\linewidth, height=6.2cm,
+  xmode=log, x dir=reverse,
+  xmin=1, xmax=10, ymin=0, ymax=1.05,
+  xtick={1,2,4,10}, xticklabels={1,2,4,10},
+  xlabel={Price received by fishers relative to the minimum cost of capture, $(p_A+\pi+s)/\cmin$},
+  ylabel={Share of the maximum},
+  legend style={at={(0.5,1.03)},anchor=south,draw=none,font=\small,legend columns=3},
+  tick label style={font=\small}, label style={font=\small}]
+\addplot[domain=1:10,samples=200,thick,black] {1/x};
+\addplot[domain=1:10,samples=200,thick,dashed,blue!70!black] {1-1/x};
+\addplot[domain=1:10,samples=200,thick,dotted,red!70!black] {4*(1/x)*(1-1/x)};
+\legend{Stock $X/K$, Effort $qE/r$, Catch $h/h_{\max}$}
+\end{axis}
+\end{tikzpicture}
+\caption{Steady state of an open-access fishery as farming gets cheaper. The horizontal axis decreases from left to right, as the cost of farming falls. Catch is relative to the maximum sustainable yield $rK/4$. Capture ends where the ratio reaches 1. Drawn from equations \eqref{eq:xoa} and \eqref{eq:eoa}.}\label{fig:model}
+\end{figure}
+
+\paragraph{When capture ends.}
+
+\begin{proposition}[Exit]\label{prop:exit}
+Capture of a farmable species ends, with $E=0$, if and only if
+\begin{equation}\label{eq:exit}
+p_A(t) + \pi + s(t) = c_A(t) + \rho(t) + \pi + s(t) \leq \cmin .
+\end{equation}
+\end{proposition}
+
+Two dates follow. Capture starts to retreat at $t^{*}$, when farming undercuts the price that sustains the current fishery, $p_A(t^{*})+\pi = c_C(X_{t^{*}}) - s(t^{*})$. Capture ends at $t^{**}$, when \eqref{eq:exit} holds with equality. The gap between the two dates is set by how depleted the stock is. Take a stock fished down to a tenth of its unfished biomass: its current cost of capture is ten times the minimum, so farming must become ten times cheaper than catching is today before the last boat leaves. Take a stock that is barely fished: the two dates almost coincide. In both cases a subsidy postpones $t^{**}$, since the price of farmed fish must then fall further, below $\cmin - s - \pi$. The subsidy buys years of fishing, and so does the rent of scarce farming space, which keeps the price of farmed fish above its cost.
+
+\begin{proposition}[The end does not depend on the owner]\label{prop:regime}
+The exit condition \eqref{eq:exit} is the same under open access and under a single owner who maximizes the rent of the fishery.
+\end{proposition}
+
+\begin{proof}
+A single owner earns $\left[(p_A+\pi+s) - w/(qX)\right] h$ per period. If \eqref{eq:exit} holds, the term in brackets is non-positive for every $X \leq K$, and the stock can never exceed $K$; any positive harvest loses money, so the owner harvests nothing. If \eqref{eq:exit} fails, the term is positive near $X=K$, and a small harvest from a large stock earns a positive rent under either regime.
+\end{proof}
+
+The proposition separates two questions that are often confused. Property in the fishery decides how much fish remains while the fishery lasts and who keeps the rent; it does not decide whether the fishery lasts. That is decided by the price of farmed fish against the cheapest possible catch.
+
+\paragraph{The cost of farming.} The cost of farming falls with accumulated experience, as in other new industries \citep{wright1936,arrow1962}. I model it as
+\begin{equation}\label{eq:learning}
+c_A(t) = c_A(t_0)\left(\frac{Q(t)}{Q(t_0)}\right)^{-b} \left(\frac{P_F(t)}{P_F(t_0)}\right)^{\theta},
+\end{equation}
+where $Q$ is the cumulative farmed output of the species, $b$ the learning elasticity, so that each doubling of $Q$ cuts the cost by $1-2^{-b}$, and $P_F$ the price of feed, with elasticity $\theta$. The feed term matters because carnivorous species still eat fishmeal and fish oil made from wild fish \citep{naylor2021}, so part of the cost of farming depends on another fishery \citep{hannesson2003}.
+
+The rent $\rho$ does not follow the learning curve: it depends on how scarce suitable space is and on how the state allocates it. For Norwegian salmon it can be measured directly, as the difference between the price of farmed salmon and its cost per kilogram, both reported by the Directorate of Fisheries \citep{fiskeridir_laks}. The projections report two scenarios, with $\rho$ held at its recent level and with $\rho=0$.
+
+Equation~\eqref{eq:learning} need not hold forever. If the price of farmed fish stops falling above $\cmin-s-\pi$, the date $t^{**}$ never arrives, and the strong hypothesis fails for that species. The paper reports that case as a result, not as a failure of the calculation: it means that, for that species, capture retreats but does not end.
+
+\subsection{Predictions}\label{sec:predictions}
+
+Each prediction comes with the result that would refute it.
+
+\begin{enumerate}[label=\textbf{P\arabic*.},leftmargin=*]
+\item \emph{The farmer sets the price.} For species in which farming has become the main source, the real price of the wild product follows the cost of farming. Refuted if, after farming dominates a species, the wild price does not co-move with the farmed price or cost.
+\item \emph{Effort retreats.} After $t^{*}$, fishing effort on the species falls, except where subsidies cover the gap. Catch may first rise (Proposition~\ref{prop:retreat}). Refuted if effort does not fall after $t^{*}$ in unsubsidized fleets.
+\item \emph{Subsidized fleets leave last.} Among fleets fishing the same species, the share of effort that survives after $t^{*}$ rises with the subsidy per tonne. Refuted if survival is unrelated to subsidies.
+\item \emph{Strong hypothesis.} Without subsidies, commercial capture of every farmable species ends once \eqref{eq:exit} holds, or survives only as a niche sold at a measurable premium $\pi$. Refuted by a farmable species whose capture remains profitable without subsidy, at the price of the farmed product, after $p_A$ has fallen below $\cmin$.
+\end{enumerate}
+
+By a farmable species I mean one whose full life cycle is closed in commercial production, so that farms do not depend on wild juveniles. Species that cannot yet be farmed lie outside P4; the prediction for them is the retreat of P2 through substitution, not exit.
+
+\subsection{Data}\label{sec:data}
+
+Table~\ref{tab:data} lists the sources. No dataset under a non-commercial license will be used in a figure; numbers from such sources may be cited in the text with their source. The license of each source is checked before its data are used.
+
+\begin{table}[t]
+\centering
+\caption{Data}\label{tab:data}
+\footnotesize
+\begin{tabular}{p{4.0cm}p{3.9cm}p{2.6cm}p{3.0cm}}
+\toprule
+Data & Source & Use & License \\
+\midrule
+Production by species, capture and farming, since 1950 & FAO, FishStatJ & $Q(t)$, market shares (P1) & CC BY 4.0 \\
+Value of farmed output by species & FAO, FishStatJ & farmed price $p_A$ & CC BY 4.0 \\
+Price and cost per kg of farmed salmon & Norwegian Directorate of Fisheries \citep{fiskeridir_laks} & $p_A$, $c_A$, $\rho$ & to verify \\
+Costs, landings and prices by species, effort, by fleet segment & EU annual economic report on the fishing fleet \citep{stecf2025} & $c_C$, wild price, effort (P2, P3) & CC BY 4.0 \\
+Costs and earnings of the Norwegian fishing fleet & Norwegian Directorate of Fisheries & $c_C$ & to verify \\
+Ex-vessel prices of wild fish & NOAA Fisheries; \citet{sumaila2007,tai2017} & wild price (P1) & to verify \\
+Stock status, biomass relative to unfished & RAM Legacy database \citep{ricard2012} & $X_t/K$, hence $\cmin$ & CC BY 4.0 \\
+Subsidies by country and type & \citet{sumaila2019} & $s$ (P3) & to verify \\
+Fishing effort by vessel & Global Fishing Watch \citep{kroodsma2018} & P2, P3, numbers in the text only & CC BY-NC 4.0; not for figures \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Strategy}\label{sec:strategy}
+
+The main analysis is the calculation of the two dates. The species are chosen by a rule fixed before any species-level data are analyzed. A species enters if its full life cycle is closed in commercial farming and three public series exist for it under licenses that allow figures: the price or the cost of the farmed product, the cost per tonne of a fleet that catches it, and the status of the stock that fleet fishes. The likely candidates are Atlantic salmon, Atlantic cod, European seabass and shrimp, but which species qualify is a result of applying the rule, not a choice.
+
+For each species I estimate the learning elasticity $b$ from \eqref{eq:learning}, allowing for a break in the trend; compute $\cmin$ from \eqref{eq:cmin} with fleet costs and depletion ratios; and solve for $t^{*}$ and $t^{**}$, with confidence intervals obtained by resampling the estimated parameters, with and without subsidies and with and without the rent of farming space. Where only the price of the farmed product is published, the learning curve is estimated on that price, and the rent is part of it. Wild prices come from national sources, because FAO does not publish the value of capture by species. Norway is the anchor case, because it publishes the cost of farming, the price of farmed fish and the cost of fishing for the same years. The wild premium $\pi$ is estimated from the gap between wild and farmed prices of the same species and product form. Every projected date is reported with the assumptions of its scenario. The details of each stage are fixed in the registered plan \citep{cunha2026pap}.
+
+The tests of P1 to P3 are secondary. They check the mechanism, not the dates, and other specifications of each test are reported as robustness checks.
+
+\subsection{Registration and timeline}\label{sec:registration}
+
+The question was first written down on 3 December 2026, in a planning document derived from an essay by the author, and this draft was written the same month. At that point the author had seen only aggregate statistics \citep{fao2024,fao2026}, the published studies cited in Section~\ref{sec:literature} and the descriptions and licenses of the sources in Table~\ref{tab:data}; no species-level series of production, prices, costs or effort had been downloaded.
+
+One prediction was shaped by evidence already seen: P1 was suggested by the salmon market studies \citep{asche1999,valderrama2010}. Its registered test therefore excludes salmon, which is reported separately as the case that motivated the prediction and does not count as a test of it.
+
+Before the species-level data are downloaded, this section, the definitions of the variables and the estimation choices will be deposited with a timestamp in a public repository. The repository will hold the data files with their dates and SHA-256 checksums, the scripts and a log of commits for each stage. Any later departure from the plan will be listed in an appendix, with its date and its reason. Results from the registered plan and exploratory results are reported in separate subsections. \pending{deposit on Zenodo, cite here and give the commit of the deposited version.}
+
+\section{Results}\label{sec:results}
+
+\subsection{Registered analyses}
+\pending{to be written after the calculation: learning elasticities by species (table); minimum capture costs $\cmin$ and depletion ratios (table); dates $t^{*}$ and $t^{**}$ with confidence intervals, with and without subsidies (table and figure); years bought by subsidies; tests of P1 to P3, excluding salmon from P1; the verdict on P4.}
+
+\subsection{Motivating case and exploratory analyses}
+\pending{salmon for P1, reported apart from the registered test; any analysis not in the registered plan.}
+
+\section{Discussion}\label{sec:discussion}
+
+\subsection{From fish to space}\label{sec:space}
+
+Proposition~\ref{prop:regime} says that the end of capture does not require anyone to own the fish. It does not say that the sea stays without owners. As capture retreats, the value of the sea moves from the fish to the space where fish are grown, and that space can be sold: Norway already auctions new capacity for salmon farming, at prices of the order of NOK~200{,}000 per tonne of permitted biomass since 2018 \citep{nfd2026}. This paper already uses that value: the rent of scarce space keeps the price of farmed fish above its cost and so postpones the end of capture. When the value of farming space exceeds the cost of delimiting and protecting it, and so when titles over the sea emerge, is the question of a companion paper. The projections of farmed output in this paper are one of its inputs.
+
+\subsection{Objections}\label{sec:objections}
+
+\emph{``Most aquaculture is not even at sea.''} True: in 2022, 62.6\% of farmed aquatic animals came from inland waters \citep{fao2024}, mostly freshwater species in Asia. They matter to the argument as substitutes, because a tonne of tilapia or pangasius competes with a tonne of wild whitefish and so lowers the price that sustains the fishery.
+
+\emph{``Farming depends on fishing for feed.''} Carnivorous farmed fish still eat fishmeal and fish oil \citep{naylor2000,naylor2021}, and under open access in the feed fishery, aquaculture can shift overfishing from edible fish to feed fish \citep{hannesson2003}. The feed term in \eqref{eq:learning} brings this into the calculation: if feed becomes more expensive, $c_A$ shows it.
+
+\emph{``A dominant farmer may want the wild stock depleted.''} \citet{anderson1985} shows that an aquaculture firm with market power may, in some cases, gain from overexploitation of the wild stock, since it removes a competitor. P1 is stated for competitive farming; where farming is concentrated, the test must allow for this case.
+
+\emph{``Wild Alaskan salmon survives.''} It survives where entry is limited and the product sells at a premium. That is the niche of P4, with a measurable $\pi$, and its survival under limited entry is consistent with the model rather than against it.
+
+\emph{``Quotas concentrate fishing in few hands.''} This is a criticism of who keeps the rent, not of whether the stock survives. The two questions have different answers, and Proposition~\ref{prop:regime} shows why they should be kept apart.
+
+\subsection{Carbon}
+
+The question of this paper came from an essay on carbon, so a reader may expect a claim that farming would make the ocean absorb more of it. The paper makes no such claim. Farming at sea barely changes how much CO$_2$ the ocean takes up; the carbon gain of the argument comes from ending subsidized fishing, and it is small. Appendix~\ref{app:carbon} gives the numbers.
+
+\section{Limitations}\label{sec:limitations}
+
+\emph{The strong hypothesis is a hypothesis.} ``Commercial capture will cease'' enters only as P4, with the result that would refute it. World capture today is flat, not falling.
+
+\emph{Partial equilibrium, one species at a time.} The model holds demand, the prices of other foods and the cost of effort fixed, and treats each pair of farmed and wild products apart. Substitution across many species, growing demand and changes in fuel prices can move the dates.
+
+\emph{The learning curve may stop.} The projections assume that the estimated curve continues. Productivity growth in salmon farming has already slowed \citep{asche2013}; the paper reports the case in which the curve stops above the exit threshold, rather than assuming it away.
+
+\emph{The rent of space is a scenario.} The rent of farming space depends on regulation, which the paper does not model; it is projected in two scenarios, held at its recent level and set to zero.
+
+\emph{Projections and associations, not causal effects.} The dates are projections under stated assumptions. The tests of P1 to P3 are associations.
+
+\emph{Scope of the words.} ``Predatory fishing'' does not describe all commercial fishing; the exact term is fishing under open access. The figure of 54\% from \citet{sala2018} is an upper bound: it holds without subsidies, with the higher estimate of labor costs, at current fishing rates.
+
+\section{Conclusion}\label{sec:conclusion}
+
+The hunters of the Pleistocene did not disappear because hunting was forbidden. They disappeared because farming paid more. This paper argues that the sea is going through the same transition, species by species, and that the date of each transition can be projected from the price of farmed fish, the cost of catching from an unfished stock and the subsidy that separates them.
+
+The subsidy does not save a fishery; it buys it time. The question, then, is not whether farming will replace fishing, but when, and how many years each subsidy is buying.
+
+\section*{Data and code availability}
+All data come from public sources listed in Table~\ref{tab:data}. The data files, with their dates and SHA-256 checksums, the scripts and the registered plan will be deposited in a public repository, with copies of the public data in a Zenodo record. \pending{repository link.}
+
+\section*{Declaration of generative AI use}
+The author used Claude (Anthropic) throughout this work. The research question originates in an essay by the author on carbon dioxide, energy and public policy (in preparation), whose section on the recycling of nutrients by whales led to the questions of who owns the sea and when farming replaces fishing. Under the author's direction, the AI system searched for and summarized sources, checked the bibliographic references against Crossref, proposed the formal model and drafted the text. The author chose the question, the thesis and the predictions, decided how the evidence is interpreted, reviewed the sources and revised the text. The author takes full responsibility for the content. The figure is drawn by code from the equations of the model; no image was generated or altered by AI. The AI system is not an author.
+
+\section*{Competing interests}
+The author reports no competing interests.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\begin{appendices}
+\section{Carbon}\label{app:carbon}
+
+Farming at sea barely increases the CO$_2$ the ocean takes up. The carbon gain of the argument comes from ending subsidized fishing.
+
+\emph{Farming is not capture.} Farmed fish and shrimp emit CO$_2$ through their feed and the energy they use. Bivalves emit too: building a shell releases CO$_2$ into seawater, and observational and experimental studies do not support the claim that bivalve farming is a CO$_2$ sink \citep{pernet2024}. Seaweed takes up carbon as it grows, but its biomass turns over quickly, and showing that the carbon stays out of the atmosphere for more than 100 years, the usual definition of sequestration, is very hard at sea \citep{hurd2022}.
+
+\emph{Big fish that sink.} Large fish that die at sea carry their carbon to the deep ocean. Fishing has released at least 0.73 billion tonnes of CO$_2$ since 1950, carbon that would otherwise have sunk with the fish, and 43.5\% of the carbon extracted by fishing on the high seas comes from areas that would be unprofitable without subsidies \citep{mariani2020}. For the climate this is small: on average about 0.01 billion tonnes a year, against about 42 billion tonnes of CO$_2$ emitted from fossil fuels and land-use change in 2024 \citep{friedlingstein2026}. For the argument it matters: removing subsidies also lets more carbon sink.
+
+The claim that holds, then, is less depletion and less subsidized fishing. Carbon enters as a small bonus, not as a reason for the argument.
+\end{appendices}
+
+\end{document}
