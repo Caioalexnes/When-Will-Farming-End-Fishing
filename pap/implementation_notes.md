@@ -119,3 +119,20 @@ changed.
 - **Fiskeridirektoratet.** A vessel group reports its costs in every year for which the survey
   publishes its income statement (operating costs and depreciation). The share of a species is its
   first-hand value over the group's first-hand value of all species, from the same table.
+
+## 8 December 2026: record of part 2 of stage 01 (no new decision)
+
+- The Fiskeridirektoratet tables by vessel group (17 files, 2009-2025) were downloaded by stage 00
+  on 8 December 2026 and added to `data/raw/download_log.csv`. They hold an income statement and a
+  table of first-hand value by species for each group; the total row reads "Total alle fiskeslag"
+  (2011-2013: "Totalt alle fiskeslag"). Their license is still to verify; nothing from them goes
+  into a figure before it is.
+- Code fix, no change of rule: STECF writes FAO major areas as "Area 27" and RAM as "27". The first
+  run of part 2 compared them as text and found no area in common for any species; the run
+  recorded here compares the area numbers.
+- Criterion (i) was checked for the one item that passed (ii) to (iv), Atlantic bluefin tuna,
+  in its FAO Cultured Aquatic Species fact sheet; the sentence is quoted in
+  `data/derived/criterion_i_v.csv`.
+- Result, in `pap/inclusion_2026-12-08.csv`: no item satisfies all five criteria. Of the 769
+  items, 176 are not species, 275 fail (ii-a), 299 fail (iv-a), 16 fail (iii), 2 fail (iv-b)
+  (Atlantic cod, turbot) and 1 fails (i) (Atlantic bluefin tuna).

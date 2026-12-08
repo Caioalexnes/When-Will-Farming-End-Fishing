@@ -1,0 +1,3 @@
+code,criterion,result,source,url,quote,checked_utc
+BFT,i,fail,"FAO Cultured Aquatic Species Information Programme, Thunnus thynnus",https://www.fao.org/fishery/culturedspecies/thunnus_thynnus/en,"To date, all commercial tuna aquaculture rely on the wild capture of young fish for use as seeds, though artificially produced seeds starting from fertilized eggs have been successfully raised to marketable size in research institutions.",2026-12-08
+BFT,v,pass,"FAO (CC BY 4.0); STECF (CC BY 4.0, Commission Decision 2011/833/EU); RAM Legacy v4.66 (CC BY 4.0)",data/raw/download_log.csv,,2026-12-08

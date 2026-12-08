@@ -11,6 +11,7 @@ time of download, its size, its SHA-256 checksum and its license; the checksums 
 | `raw/fao/Capture_2026.1.0.zip` | FAO, Global capture production 2026.1.0 (1950-2024) | 5 Dec 2026 | yes |
 | `raw/ram/RAMLDB_v4.66.zip` | RAM Legacy Stock Assessment Database v4.66, doi:10.5281/zenodo.14043031 | 5 Dec 2026 | no (112 MB) |
 | `raw/stecf/stecf_25-07_data.zip` | STECF 25-07, 2025 Annual Economic Report on the EU fishing fleet, data | 5 Dec 2026 | no (420 MB) |
+| `raw/fiskeridir/driftsresultater-fartoygrupper-<year>.xls(x)` | Fiskeridirektoratet, profitability survey of the fishing fleet, tables by vessel group, 2009-2025 (17 files) | 8 Dec 2026 | yes |
 
 Files over 50 MB are not committed, because GitHub refuses files over 100 MB; copies go to the Zenodo
 data record.

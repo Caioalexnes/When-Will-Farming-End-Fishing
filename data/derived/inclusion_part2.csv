@@ -1,0 +1,20 @@
+code,Scientific_Name,Name_En,iii,iii_stecf_segments,iii_stecf_best,iii_max_share_stecf,iii_norway_groups,iii_max_share_norway,ram_stock_areas,iv_b,iv_b_matches,pass_part2
+AMJ,Seriola quinqueradiata,Japanese amberjack,False,,,0.0,,0.0,JAMBERJPN:61,False,,False
+TUR,Scophthalmus maximus,Turbot,True,BGR BGR MBS DFN1218 NGI *,BGR BGR MBS DFN1218 NGI *: 3 years,0.953,,0.0,TURIIIa:27,False,,False
+REV,Pagrus major,Red seabream,False,,,0.0,,0.0,RBRMECS:61;RBRMSETOE:61;RBRMSETOW:61,False,,False
+CBA,Rachycentron canadum,Cobia,False,,,0.005,,0.0,COBGM:31;COBSATLC:31,False,,False
+BAH,Paralichthys olivaceus,Olive flounder,False,,,0.0,,0.0,OFLOUNECS:61;OFLOUNNSJ:61;OFLOUNPAC:61;OFLOUNSETO:61,False,,False
+BFT,Thunnus thynnus,Atlantic bluefin tuna,True,ESP ESP MBS HOK1218 NGI *;ESP ESP MBS PS 2440 NGI *;FRA FRA MBS HOK0612 NGI;FRA FRA MBS PS 2440 NGI *;ITA ITA MBS PS 40XX NGI;MLT MLT MBS PS 1824 NGI *;MLT MLT MBS PS 2440 NGI,ITA ITA MBS PS 40XX NGI: 15 years,1.0,,0.0,ATBTUNAEATL:27;ATBTUNAWATL:21,True,ESP ESP MBS HOK1218 NGI * / ATBTUNAEATL (area 27),True
+PBF,Thunnus orientalis,Pacific bluefin tuna,False,,,0.001,,0.0,PACBTUNA:61,False,,False
+AMB,Seriola dumerili,Greater amberjack,False,,MLT MLT MBS DFN0612 NGI: 1 years,0.595,,0.0,GRAMBERGM:31;GRAMBERSATLC:31,False,,False
+TXK,Takifugu rubripes,Tiger pufferfish,False,,,0.0,,0.0,JPUFFIMKB:61;JPUFFSOJECSSI:61,False,,False
+COD,Gadus morhua,Atlantic cod,True,DEU DEU NAO DTS1012 NGI *;DEU DEU NAO DTS1218 NGI;LTU LTU NAO DFN1012 NGI *;LTU LTU NAO DTS2440 NGI *;LVA LVA NAO DFN2440 NGI;POL POL NAO DFN1218 *;POL POL NAO DTS1218 *;POL POL NAO DTS1824 *;POL POL NAO PG 1012;SWE SWE NAO DFN0812 NGI *,LTU LTU NAO DFN1012 NGI *: 11 years,1.0,001;002;003;004;005;006,0.687,CODGB:21;CODGOM:21,False,,False
+SBF,Thunnus maccoyii,Southern bluefin tuna,False,,,0.013,,0.0,SBT:57,False,,False
+RPG,Pagrus pagrus,Red porgy,False,,,0.429,,0.0,RPORGYSATLC:31,False,,False
+TRZ,Pseudocaranx dentex,White trevally,False,,,0.072,,0.0,TREVALLYTRE7:81,False,,False
+ABP,Haliotis midae,Perlemoen abalone,False,,,0.0,,0.0,SAABALONESA:47,False,,False
+HAL,Hippoglossus hippoglossus,Atlantic halibut,False,,,0.013,,0.032,ATHAL3NOPs4VWX5Zc:21;ATHAL5YZ:21,False,,False
+JJM,Trachurus japonicus,Japanese jack mackerel,False,,,0.0,,0.0,JMACKPJPN:61;JMACKTSST:61,False,,False
+MAS,Scomber japonicus,Pacific chub mackerel,False,,MLT MLT MBS PS 1218 NGI: 2 years,1.0,,0.0,CMACKPCOAST:77;CMACKPJPN:61;CMACKTSST:61,False,,False
+DZS,Haliotis iris,Rainbow abalone,False,,,0.0,,0.0,PAUANPAU5A:81;PAUAPAU5B:81;PAUAPAU5D:81;PAUAPAU7:81;PAUASPAU5A:81,False,,False
+GSU,Chrysophrys auratus,Silver seabream,False,,,0.003,,0.0,NZSNAPNZ1BOP-HAGU:81;NZSNAPNZ1ENLD:81;NZSNAPNZ7:81;NZSNAPNZ8:81,False,,False
