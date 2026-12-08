@@ -76,3 +76,46 @@ summed.
     (pass, fail or not evaluated), the reason, and the numbers used (years with quantity, years
     with a price, RAM stocks, segments and years). It is committed before stage 02 runs and
     before any series is related to another.
+
+## 5 December 2026, later: after part 1 of stage 01
+
+Status: approved by the author on 8 December 2026, before part 2 of stage 01 (criteria (iii),
+(iv-b), (i) and (v)) was run.
+
+### What had been run before this entry
+
+Part 1 of stage 01 (`code/01_inclusion.py`), as fixed in the entry above: whether each item is a
+species, criterion (ii) and criterion (iv-a), for all 769 items. Output:
+`data/derived/inclusion_part1.csv`. No series was related to another; no cost or landings series
+was opened.
+
+### Clarification of criterion (iv-a): matches through WoRMS
+
+A synonym can be spelled like the accepted name of another taxon. Part 1 first matched *Sparus
+aurata* (gilthead seabream) to New Zealand snapper stocks, because WoRMS lists "Chrysophrys
+auratus" among the old names of *S. aurata*, and that is also the accepted name of the snapper.
+A match through WoRMS therefore also requires the RAM stock's WoRMS taxon ID to be the same valid
+taxon as the FAO species. This removes that one false match and adds none. *(Decision E: approved.)*
+
+### Note on criterion (iv-a): biomass relative to a management target
+
+For many stocks, mostly those assessed by ICES (European seabass, common sole, the cod stocks of
+the Northeast Atlantic), RAM reports spawning biomass only relative to a management target (MSY
+Btrigger), not to unfished biomass or to biomass at MSY. RAM's field `BdivBmsypref` falls back on
+that target when no MSY ratio exists. The plan asks for B/B0 or B/Bmsy, so these stocks do not
+satisfy (iv-a); the output lists them in the column `ram_stocks_without_B0_or_Bmsy`. Nothing is
+changed.
+
+### Criterion (iii): what "reports the segment's costs" means
+
+- **STECF.** A segment reports its costs in a year when it has a value (zero included) for each of
+  the seven cost items that STECF subtracts to obtain net profit: personnel costs, value of unpaid
+  labour, energy costs, repair and maintenance costs, other variable costs, other non-variable
+  costs and consumption of fixed capital. Lease payments for quota are left out, as STECF also
+  does, because they transfer rent between fishers. The share of a species is its value of
+  landings (`totvallandg`, euro) over the segment's value of landings of all species, both summed
+  over sub-regions, from the sheets "FS_landings FAO" of the fleet-segment file. A segment is the
+  STECF fleet segment (`fs_name`) as published, clusters included. *(Decision F: approved.)*
+- **Fiskeridirektoratet.** A vessel group reports its costs in every year for which the survey
+  publishes its income statement (operating costs and depreciation). The share of a species is its
+  first-hand value over the group's first-hand value of all species, from the same table.
