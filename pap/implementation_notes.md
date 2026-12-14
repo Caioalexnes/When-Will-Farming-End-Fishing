@@ -136,3 +136,53 @@ changed.
 - Result, in `pap/inclusion_2026-12-08.csv`: no item satisfies all five criteria. Of the 769
   items, 176 are not species, 275 fail (ii-a), 299 fail (iv-a), 16 fail (iii), 2 fail (iv-b)
   (Atlantic cod, turbot) and 1 fails (i) (Atlantic bluefin tuna).
+
+## 14 December 2026: exploratory analysis
+
+Status: approved by the author on 14 December 2026, before anything in it was run.
+
+### Why, and what had been seen
+
+The registered rule admits no species (`pap/inclusion_2026-12-08.csv`). On 14 December 2026 the
+author chose to report that result as it stands and to add an exploratory analysis, reported in a
+separate section and not counted as a test of P1 to P4, as the plan's interpretation rules allow
+("Analyses not in this plan are reported in a separate section, as exploratory").
+
+Seen before this entry: the outcome of every criterion for the 769 items; for the 19 items that
+passed part 1, the shares of each species in the value of landings of STECF segments and
+Norwegian vessel groups, and whether each segment reported its costs in each year; and the list
+of RAM stocks with biomass relative only to a management target. No price, no cost value and no
+biomass value has been opened.
+
+### The one change: criterion (iv)
+
+A stock also satisfies (iv-a) and (iv-b) when no B/B0 or B/Bmsy exists for it, RAM v4.66 reports
+its spawning biomass relative to the management target (`SSBdivSSBmgt`), and its most recent
+assessment in RAM is by ICES (`assessment.mostrecent`, `assessor.mgmt` = "ICES"), so that the
+target is MSY Btrigger. Every other criterion and Decisions A to F stay as registered. The rule
+is re-run for all 769 items with this change, and the result is written to a dated file and
+committed before any price or cost series is opened. No species is added or removed by judgment.
+
+### Conversion to X/K
+
+The plan sets X/K = (B/Bmsy)/2 when B0 is not reported. For the stocks admitted by this entry,
+B/Bmsy is taken as 0.5 x SSB/MSY Btrigger, following the approximation MSY Btrigger = 0.5 Bmsy of
+Froese, Tsikliras, Scarcella and Gascuel (2021), Marine Policy 125, 104282,
+doi:10.1016/j.marpol.2020.104282. Hence X/K = SSB/(4 MSY Btrigger).
+
+Sensitivity: MSY Btrigger = Bmsy, so X/K = SSB/(2 MSY Btrigger). This doubles X/K and the
+minimum cost of capture, and so gives later dates. Both are reported.
+
+### Salmon
+
+As in the plan, salmon is the case that motivated P1 and is reported apart. It has no RAM stock
+under either rule, so its dates are not computed. Its P1 relation is reported if a series of the
+wild price of Atlantic salmon with at least ten years exists in the sources of Table 1 of the
+plan (STECF, NOAA); otherwise the paper says that no such series exists.
+
+### Everything else
+
+Estimation, projection, scenarios, uncertainty and the rules for P1 to P4 are those of the plan,
+applied to the species admitted by this entry. Their results carry the label "exploratory"
+wherever they appear, including the abstract and the conclusion, which state the registered
+result first.
