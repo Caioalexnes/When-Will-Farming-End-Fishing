@@ -33,9 +33,12 @@ COSTS = ["totcrewwage", "totunpaidlab", "totenercost", "totrepcost", "totvarcost
          "totdepcost"]  # Decision F: the seven cost items of STECF's net profit
 RAM_ZIP = config.RAW / "ram" / "RAMLDB_v4.66.zip"
 RAM_XLSX = "RAMLDB v4.66/Excel/RAMLDB v4.66 (assessment data only).xlsx"
-# Norwegian names of the candidate species in the vessel-group tables. Species of the candidate
-# list that Norway does not land are absent from every table and need no name.
-NO_NAMES = {"COD": ["Torsk"], "HAL": ["Kveite"], "BFT": ["Makrellstørje", "Makrellstørje (tunfisk)"]}
+# Norwegian names of the candidate species in the vessel-group tables. Every species name in the
+# 2009-2025 tables was listed and matched to the candidates: cod (Torsk), Atlantic halibut (Kveite)
+# and turbot (Piggvar). Tunas appear only as a group ("Tunfisk og tunfisklignende arter"), which is
+# not a species and is not assigned to one. Bluefin's own names are kept in case a table lists it.
+NO_NAMES = {"COD": ["Torsk"], "HAL": ["Kveite"], "TUR": ["Piggvar"],
+            "BFT": ["Makrellstørje", "Makrellstørje (tunfisk)"]}
 SHARE, MIN_YEARS = 0.5, 3
 
 
@@ -112,26 +115,10 @@ def ram_areas(stockids):
     return st[st["stockid"].isin(stockids)][["stockid", "primary_FAOarea", "region"]]
 
 
-def main():
-    p1 = pd.read_csv(config.DERIVED / "inclusion_part1.csv")
-    cand = p1[p1["pass_part1"]].copy()
-    codes = set(cand["code"])
-
-    cache = config.DERIVED / "stecf_shares.csv"
-    if "--reuse-stecf" in sys.argv and cache.exists():  # the STECF workbook takes long to read
-        st = pd.read_csv(cache)
-    else:
-        st, subreg = stecf_aggregates(codes)
-        st = st.merge(subreg, left_on="sub_reg", right_on="code", how="left", suffixes=("", "_sr")).drop(
-            columns="code_sr")
-        st.to_csv(cache, index=False)
-    no = fiskeridir_shares()
-    no.to_csv(config.DERIVED / "fiskeridir_shares.csv", index=False)
-
-    stocks = {c: s.split(";") for c, s in zip(cand["code"], cand["ram_stocks"].fillna(""))}
+def evaluate(cand, stocks, st, no):
+    """(iii) and (iv-b) for each candidate; stocks maps a code to its admitted RAM stock ids."""
     areas = ram_areas([x for v in stocks.values() for x in v if x])
     area_of = dict(zip(areas["stockid"], areas["primary_FAOarea"].astype(str).str.extract(r"(\d+)")[0]))
-
     out = []
     for _, r in cand.iterrows():
         c = r["code"]
@@ -154,7 +141,7 @@ def main():
         grp_years = n[n["share"] >= SHARE].groupby("group")["year"].nunique()
         groups = [g for g, k in grp_years.items() if k >= MIN_YEARS]
         iii = bool(segs or groups)
-        # (iv-b): a stock of the species with B/B0 or B/Bmsy in an area where a qualifying segment lands it
+        # (iv-b): an admitted stock of the species in an area where a qualifying segment lands it
         stock_area = {x: area_of.get(x) for x in stocks[c] if x}
         match = []
         for k, ar in seg_area.items():
@@ -175,6 +162,27 @@ def main():
         })
     res = pd.DataFrame(out)
     res["pass_part2"] = res["iii"] & res["iv_b"]
+    return res
+
+
+def stecf_table(codes, cache):
+    if "--reuse-stecf" in sys.argv and cache.exists():  # the STECF workbook takes long to read
+        return pd.read_csv(cache)
+    st, subreg = stecf_aggregates(codes)
+    st = st.merge(subreg, left_on="sub_reg", right_on="code", how="left", suffixes=("", "_sr")).drop(
+        columns="code_sr")
+    st.to_csv(cache, index=False)
+    return st
+
+
+def main():
+    p1 = pd.read_csv(config.DERIVED / "inclusion_part1.csv")
+    cand = p1[p1["pass_part1"]].copy()
+    st = stecf_table(set(cand["code"]), config.DERIVED / "stecf_shares.csv")
+    no = fiskeridir_shares()
+    no.to_csv(config.DERIVED / "fiskeridir_shares.csv", index=False)
+    stocks = {c: s.split(";") for c, s in zip(cand["code"], cand["ram_stocks"].fillna(""))}
+    res = evaluate(cand, stocks, st, no)
     res.to_csv(config.DERIVED / "inclusion_part2.csv", index=False)
     print(res[["code", "Name_En", "iii", "iii_max_share_stecf", "iii_max_share_norway", "iv_b",
                "pass_part2"]].to_string())

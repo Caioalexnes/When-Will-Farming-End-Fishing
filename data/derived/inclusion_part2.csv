@@ -1,6 +1,6 @@
 code,Scientific_Name,Name_En,iii,iii_stecf_segments,iii_stecf_best,iii_max_share_stecf,iii_norway_groups,iii_max_share_norway,ram_stock_areas,iv_b,iv_b_matches,pass_part2
 AMJ,Seriola quinqueradiata,Japanese amberjack,False,,,0.0,,0.0,JAMBERJPN:61,False,,False
-TUR,Scophthalmus maximus,Turbot,True,BGR BGR MBS DFN1218 NGI *,BGR BGR MBS DFN1218 NGI *: 3 years,0.953,,0.0,TURIIIa:27,False,,False
+TUR,Scophthalmus maximus,Turbot,True,BGR BGR MBS DFN1218 NGI *,BGR BGR MBS DFN1218 NGI *: 3 years,0.953,,0.01,TURIIIa:27,False,,False
 REV,Pagrus major,Red seabream,False,,,0.0,,0.0,RBRMECS:61;RBRMSETOE:61;RBRMSETOW:61,False,,False
 CBA,Rachycentron canadum,Cobia,False,,,0.005,,0.0,COBGM:31;COBSATLC:31,False,,False
 BAH,Paralichthys olivaceus,Olive flounder,False,,,0.0,,0.0,OFLOUNECS:61;OFLOUNNSJ:61;OFLOUNPAC:61;OFLOUNSETO:61,False,,False

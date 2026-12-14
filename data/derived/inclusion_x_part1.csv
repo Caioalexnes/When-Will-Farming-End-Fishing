@@ -1,0 +1,770 @@
+rank,code,Scientific_Name,Name_En,species,years_quantity,years_price,q_2024_t,ii_a,iv_a_x,ram_match_x,ram_stocks_x,ram_stocks_x_ices_mgt,pass_part1x
+1,LNJ,Saccharina japonica,Japanese kelp,True,75,41,13746592.459999999,True,False,no match (exact name and WoRMS tried),,,False
+2,GLS,Gracilaria spp,Gracilaria seaweeds,False,75,41,7854492.898,True,False,,,,False
+3,EMA,Kappaphycus alvarezii,Cottoni seaweed,True,60,41,7723466.785,True,False,no match (exact name and WoRMS tried),,,False
+4,PNV,Penaeus vannamei,Whiteleg shrimp,True,56,41,7656263.361,True,False,no match (exact name and WoRMS tried),,,False
+5,OYC,Crassostrea spp,Cupped oysters NEI,False,75,41,7292710.053,True,False,,,,False
+6,FCG,Ctenopharyngodon idella,Grass carp(=White amur),True,75,41,6439159.447,True,False,no match (exact name and WoRMS tried),,,False
+7,TLN,Oreochromis niloticus,Nile tilapia,True,75,41,5612925.371,True,False,no match (exact name and WoRMS tried),,,False
+8,SVC,Hypophthalmichthys molitrix,Silver carp,True,75,41,5266139.352,True,False,no match (exact name and WoRMS tried),,,False
+9,CTT,Labeo catla,Catla,True,75,41,4839379.399999999,True,False,no match (exact name and WoRMS tried),,,False
+10,CLJ,Ruditapes philippinarum,Japanese carpet shell,True,61,41,4756359.16,True,False,no match (exact name and WoRMS tried),,,False
+11,FCP,Cyprinus carpio,Common carp,True,75,41,4195230.076,True,False,no match (exact name and WoRMS tried),,,False
+12,FRF,Osteichthyes,Freshwater fishes NEI,False,75,41,3814171.137,True,False,,,,False
+13,BIC,Hypophthalmichthys nobilis,Bighead carp,True,75,41,3545074.14,True,False,no match (exact name and WoRMS tried),,,False
+14,RCW,Procambarus clarkii,Red swamp crawfish,True,75,41,3502578.0,True,False,no match (exact name and WoRMS tried),,,False
+15,LRH,Labeo rohita,Roho labeo,True,75,41,3243026.12,True,False,no match (exact name and WoRMS tried),,,False
+16,PGS,Pangasianodon hypophthalmus,Striped catfish,True,75,41,3158705.1730000004,True,False,no match (exact name and WoRMS tried),,,False
+17,UDP,Undaria pinnatifida,Wakame,True,75,41,2925524.6799999997,True,False,no match (exact name and WoRMS tried),,,False
+18,WDX,Carassius spp,,False,75,41,2819848.006,True,False,,,,False
+19,SAL,Salmo salar,Atlantic salmon,True,61,41,2704463.9630000005,True,False,no match (exact name and WoRMS tried),,,False
+20,EMI,Eucheuma denticulatum,Spiny eucheuma,True,51,41,2507346.0069999998,True,False,no match (exact name and WoRMS tried),,,False
+21,FYS,Porphyra spp,Nori NEI,False,54,41,2089240.0,True,False,,,,False
+22,SCX,Pectinidae,Scallops NEI,False,46,41,1947247.053,True,False,,,,False
+23,CLZ,Clarias gariepinus,African sharptooth catfish,True,49,41,1601954.11,True,False,no match (exact name and WoRMS tried),,,False
+24,CLX,Bivalvia,Marine bivalves NEI,False,75,41,1291550.24,True,False,,,,False
+25,MIL,Chanos chanos,Milkfish,True,75,41,1212842.853,True,False,no match (exact name and WoRMS tried),,,False
+26,TRR,Oncorhynchus mykiss,Rainbow trout,True,75,41,1181668.3900000001,True,False,no match (exact name and WoRMS tried),,,False
+27,TLP,Oreochromis spp,Tilapias NEI,False,75,41,1095962.985,True,False,,,,False
+28,MZZ,Actinopterygii,Marine fishes NEI,False,75,41,1003283.775,True,False,,,,False
+29,MSX,Mytilidae,Sea mussels NEI,False,75,41,994563.504,True,False,,,,False
+30,MPS,Micropterus salmoides,Largemouth black bass,True,48,41,941652.858,True,False,no match (exact name and WoRMS tried),,,False
+31,ERS,Eriocheir sinensis,Chinese mitten crab,True,36,36,894417.494,True,False,no match (exact name and WoRMS tried),,,False
+32,SVT,Sinonovacula constricta,Constricted tagelus,True,75,41,892788.0,True,False,no match (exact name and WoRMS tried),,,False
+33,BKC,Mylopharyngodon piceus,Black carp,True,75,41,854100.211,True,False,no match (exact name and WoRMS tried),,,False
+34,GIT,Penaeus monodon,Giant tiger prawn,True,69,41,816052.818,True,False,no match (exact name and WoRMS tried),,,False
+35,CMG,Cirrhinus mrigala,Mrigal carp,True,75,41,763085.0,True,False,no match (exact name and WoRMS tried),,,False
+36,FCY,Cyprinidae,Cyprinids NEI,False,75,41,762142.1089999999,True,False,,,,False
+37,PRT,Pyropia tenera,Laver (Nori),True,75,41,748619.367,True,False,no match (exact name and WoRMS tried),,,False
+38,OYG,Magallana gigas,Pacific cupped oyster,True,75,41,714115.517,True,False,no match (exact name and WoRMS tried),,,False
+39,ITP,Ictalurus punctatus,Channel catfish,True,73,41,688789.341,True,False,no match (exact name and WoRMS tried),,,False
+40,SWB,Phaeophyceae,Brown algae,False,65,41,682551.218,True,False,,,,False
+41,WUB,Megalobrama amblycephala,Wuchang bream,True,75,41,671938.0,True,False,no match (exact name and WoRMS tried),,,False
+42,YCH,Tachysurus sinensis,Yellow catfish,True,22,22,627689.0,True,False,no match (exact name and WoRMS tried),,,False
+43,CNA,Channa argus,Snakehead,True,49,41,595707.387,True,False,no match (exact name and WoRMS tried),,,False
+44,TTS,Pelodiscus sinensis,Chinese softshell turtle,True,75,41,543052.079,True,False,no match (exact name and WoRMS tried),,,False
+45,SIN,Siniperca chuatsi,Mandarin fish,True,30,30,539785.14,True,False,no match (exact name and WoRMS tried),,,False
+46,OXW,Oreochromis aureus x O. niloticus,"Blue-Nile tilapia, hybrid",False,19,19,490285.0,True,False,,,,False
+47,PGZ,Pangasius spp,Pangas catfishes NEI,False,21,21,475461.81,True,False,,,,False
+48,GQB,Sargassum fusiforme,Fusiform sargassum,True,72,41,406372.15,True,False,no match (exact name and WoRMS tried),,,False
+49,PRF,Macrobrachium rosenbergii,Giant river prawn,True,55,41,404923.384,True,False,no match (exact name and WoRMS tried),,,False
+50,MYC,Mytilus chilensis,Chilean mussel,True,75,41,403269.5,True,False,no match (exact name and WoRMS tried),,,False
+51,BLC,Tegillarca granosa,Blood cockle,True,75,41,400921.62,True,False,no match (exact name and WoRMS tried),,,False
+52,MUL,Mugilidae,Mullets NEI,False,75,41,394324.396,True,False,,,,False
+53,RPN,Rapana spp,Sea snails,False,22,22,361919.0,True,False,,,,False
+54,FLT,Monopterus albus,Asian swamp eel,True,29,29,347897.74,True,False,no match (exact name and WoRMS tried),,,False
+55,ELJ,Anguilla japonica,Japanese eel,True,75,41,343824.225,True,False,no match (exact name and WoRMS tried),,,False
+56,SBG,Sparus aurata,Gilthead seabream,True,55,41,338227.554,True,False,no match (exact name and WoRMS tried),,,False
+57,CUJ,Apostichopus japonicus,Japanese sea cucumber,True,22,22,332637.079,True,False,no match (exact name and WoRMS tried),,,False
+58,FRG,Rana spp,Frogs,False,51,41,331727.05700000003,True,False,,,,False
+59,SRO,Silurus asotus,Amur catfish,True,43,41,317209.546,True,False,no match (exact name and WoRMS tried),,,False
+60,POP,Trachinotus ovatus,Pompano,True,19,19,305552.0,True,False,no match (exact name and WoRMS tried),,,False
+61,GPX,Epinephelus spp,Groupers NEI,False,53,41,300400.722,True,False,,,,False
+62,BSS,Dicentrarchus labrax,European seabass,True,52,41,298204.609,True,True,exact name,EBASSIVbc-VII;EBASSVIIIab,EBASSIVbc-VII;EBASSVIIIab,True
+63,LYC,Larimichthys crocea,Large yellow croaker,True,22,22,292615.0,True,False,no match (exact name and WoRMS tried),,,False
+64,KUR,Misgurnus anguillicaudatus,Pond loach,True,44,41,279210.959,True,False,no match (exact name and WoRMS tried),,,False
+65,ABX,Haliotis spp,Abalones NEI,False,54,41,275919.959,True,False,,,,False
+66,BAJ,Lateolabrax japonicus,Japanese seabass,True,27,27,260338.68,True,False,no match (exact name and WoRMS tried),,,False
+67,COH,Oncorhynchus kisutch,Coho(=Silver) salmon,True,63,41,248144.0,True,False,no match (exact name and WoRMS tried),,,False
+68,PTG,Barbonymus gonionotus,Silver barb,True,75,41,245834.21000000002,True,False,no match (exact name and WoRMS tried),,,False
+69,MNX,Macrobrachium nipponense,Oriental river prawn,True,25,25,223264.0,True,False,no match (exact name and WoRMS tried),,,False
+70,CSD,Piaractus brachypomus,Pirapatinga,True,46,41,194054.089,True,False,no match (exact name and WoRMS tried),,,False
+71,STU,Acipenseridae,Sturgeons NEI,False,41,41,191306.775,True,False,,,,False
+72,INV,Invertebrata,Aquatic invertebrates NEI,False,68,41,189768.756,True,False,,,,False
+73,GIP,Lates calcarifer,Barramundi(=Giant seaperch),True,62,41,186263.072,True,False,no match (exact name and WoRMS tried),,,False
+74,JSC,Mizuhopecten yessoensis,Yesso scallop,True,55,41,163065.559,True,False,no match (exact name and WoRMS tried),,,False
+75,YAR,Scylla paramamosain,Green mud crab,True,22,22,162349.0,True,False,no match (exact name and WoRMS tried),,,False
+76,CTO,Clarias spp,Clarias catfishes NEI,False,75,41,158074.98,True,False,,,,False
+77,SBX,Sparidae,"Porgies, seabreams NEI",False,39,39,157572.841,True,False,,,,False
+78,FGG,Osphronemus goramy,Giant gourami,True,75,41,157189.26,True,False,no match (exact name and WoRMS tried),,,False
+79,PEN,Penaeus spp,Penaeus shrimps NEI,False,75,41,130688.0,True,False,,,,False
+80,OYA,Crassostrea virginica,American cupped oyster,True,75,41,128834.046,True,False,no match (exact name and WoRMS tried),,,False
+81,CSM,Colossoma macropomum,Cachama,True,51,41,127486.75799999999,True,False,no match (exact name and WoRMS tried),,,False
+82,ULL,Arthrospira platensis,,True,22,22,126443.0,True,False,no match (exact name and WoRMS tried),,,False
+83,MET,Metapenaeus spp,Metapenaeus shrimps NEI,False,59,41,117509.78,True,False,,,,False
+84,MUS,Mytilus edulis,Blue mussel,True,75,41,110987.967,True,False,no match (exact name and WoRMS tried),,,False
+85,AMJ,Seriola quinqueradiata,Japanese amberjack,True,75,41,104300.0,True,True,exact name,JAMBERJPN,,True
+86,MUD,Scylla serrata,Indo-Pacific swamp crab,True,75,41,100803.324,True,False,no match (exact name and WoRMS tried),,,False
+87,GFZ,Cipangopaludina chinensis,Chinese mystery snail,True,22,22,99537.0,True,False,no match (exact name and WoRMS tried),,,False
+88,CRS,Portunus spp,Portunus swimcrabs NEI,False,45,39,97731.78,True,False,,,,False
+89,MSV,Perna viridis,Green mussel,True,75,41,91662.023,True,False,no match (exact name and WoRMS tried),,,False
+90,SLZ,Salmonidae,Salmonids NEI,False,17,17,88653.96,True,False,,,,False
+91,CGM,Clarias gariepinus x C. macrocephalus,"Africa-bighead catfish, hybrid",False,41,41,86245.0,True,False,,,,False
+92,FPC,Anabas testudineus,Climbing perch,True,75,41,83525.98,True,False,no match (exact name and WoRMS tried),,,False
+93,RQU,Rhopilema esculentum,,True,22,22,82992.0,True,False,no match (exact name and WoRMS tried),,,False
+94,MUZ,Perna canaliculus,New Zealand mussel,True,75,41,80795.0,True,False,no match (exact name and WoRMS tried),,,False
+95,TUR,Scophthalmus maximus,Turbot,True,41,41,79394.042,True,True,exact name,TURIIIa;TURIV,TURIV,True
+96,MSM,Mytilus galloprovincialis,Mediterranean mussel,True,75,41,76652.219,True,False,no match (exact name and WoRMS tried),,,False
+97,REV,Pagrus major,Red seabream,True,67,41,74936.516,True,True,exact name,RBRMECS;RBRMSETOE;RBRMSETOW,,True
+98,FSS,Channa striata,Striped snakehead,True,75,41,72066.99,True,False,no match (exact name and WoRMS tried),,,False
+99,RDM,Sciaenops ocellatus,Red drum,True,37,37,68744.382,True,False,no match (exact name and WoRMS tried),,,False
+100,LBB,Labeo bata,,True,11,11,67510.0,False,False,,,,False
+101,LCB,Labeo calbasu,Orangefin labeo,True,17,17,67297.0,True,False,no match (exact name and WoRMS tried),,,False
+102,TUL,Testudinata,River and lake turtles NEI,False,22,22,65914.55,True,False,,,,False
+103,WSD,Sinanodonta woodiana,Chinese pond mussel,True,22,22,63664.0,True,False,no match (exact name and WoRMS tried),,,False
+104,MGR,Argyrosomus regius,Meagre,True,28,28,62460.697,True,False,no match (exact name and WoRMS tried),,,False
+105,PPZ,Palaemonidae,"Freshwater prawns, shrimps NEI",False,43,41,62010.0,True,False,,,,False
+106,MUK,Mytilus unguiculatus,Korean mussel,True,75,41,58788.7,True,False,no match (exact name and WoRMS tried),,,False
+107,CBA,Rachycentron canadum,Cobia,True,30,30,54187.609,True,True,exact name,COBGM;COBSATLC,,True
+108,LLZ,Tachysurus dumerili,Chinese longsnout catfish,True,22,22,51559.0,True,False,no match (exact name and WoRMS tried),,,False
+109,TLM,Oreochromis mossambicus,Mozambique tilapia,True,66,41,49395.524,True,False,no match (exact name and WoRMS tried),,,False
+110,HCJ,Meretrix lusoria,Japanese hard clam,True,75,41,47652.977999999996,True,False,no match (exact name and WoRMS tried),,,False
+111,SCQ,Argopecten purpuratus,Peruvian calico scallop,True,51,41,46346.566,True,False,no match (exact name and WoRMS tried),,,False
+112,KUP,Penaeus japonicus,Kuruma prawn,True,72,41,46042.894,True,False,no match (exact name and WoRMS tried),,,False
+113,LEF,Bothidae,Lefteye flounders NEI,False,22,22,44578.0,True,False,,,,False
+114,CSI,Magallana bilineata,Slipper cupped oyster,True,52,41,42253.68,True,False,no match (exact name and WoRMS tried),,,False
+115,BAH,Paralichthys olivaceus,Olive flounder,True,42,41,41725.3,True,True,exact name,OFLOUNECS;OFLOUNNSJ;OFLOUNPAC;OFLOUNSETO,,True
+116,BFT,Thunnus thynnus,Atlantic bluefin tuna,True,40,40,36854.618,True,True,exact name,ATBTUNAEATL;ATBTUNAWATL,,True
+117,FCN,Osteochilus vittatus,Nilem carp,True,75,41,36520.14,True,False,no match (exact name and WoRMS tried),,,False
+118,FIS,Channa micropeltes,Indonesian snakehead,True,41,41,36077.668,True,False,no match (exact name and WoRMS tried),,,False
+119,TXY,Piaractus mesopotamicus x Colossoma macropomum,"Tambacu, hybrid",False,29,29,35564.9,True,False,,,,False
+120,CLH,Mercenaria mercenaria,Northern quahog(=Hard clam),True,41,41,34061.4,True,False,no match (exact name and WoRMS tried),,,False
+121,FGS,Trichopodus pectoralis,Snakeskin gourami,True,75,41,32776.36,True,False,no match (exact name and WoRMS tried),,,False
+122,YLW,Scylla olivacea,Orange mud crab,True,17,17,31769.799,True,False,no match (exact name and WoRMS tried),,,False
+123,HTF,Heteropneustes fossilis,Stinging catfish,True,16,16,29880.6,True,False,no match (exact name and WoRMS tried),,,False
+124,FLP,Penaeus chinensis,Fleshy prawn,True,55,41,27249.0,True,False,no match (exact name and WoRMS tried),,,False
+125,CRA,Brachyura,Marine crabs NEI,False,52,40,26276.962,True,False,,,,False
+126,CMA,Corbicula fluminea,Asian clam,True,60,41,25126.214,True,False,no match (exact name and WoRMS tried),,,False
+127,CBT,Clarias batrachus,Philippine catfish,True,46,41,24957.2,True,False,no match (exact name and WoRMS tried),,,False
+128,PBF,Thunnus orientalis,Pacific bluefin tuna,True,24,24,24327.41,True,True,exact name,PACBTUNA,,True
+129,TXZ,Colossoma macropomum x Piaractus brachypomus,"Tambatinga, hybrid",False,23,23,23950.0,True,False,,,,False
+130,APL,Plantae aquaticae,Aquatic plants NEI,True,41,31,22375.64,True,False,no match (exact name and WoRMS tried),,,False
+131,XFB,Bivalvia,Freshwater bivalves NEI,False,22,22,22161.0,True,False,,,,False
+132,PLZ,Pleuronectidae,Righteye flounders NEI,False,22,22,21627.968,True,False,,,,False
+133,EMX,Eucheuma spp,Eucheuma seaweeds NEI,False,40,40,21270.763,True,False,,,,False
+134,LAZ,Laminariaceae,Kelps NEI,False,33,33,21259.0,True,False,,,,False
+135,PGP,Pangasius pangasius,Pangas catfish,True,36,34,20944.13,True,False,no match (exact name and WoRMS tried),,,False
+136,LBI,Labeo gonius,Kuria labeo,True,11,11,20677.0,False,False,,,,False
+137,CHU,Oncorhynchus keta,Chum(=Keta=Dog) salmon,True,13,13,20476.0,False,False,,,,False
+138,AMB,Seriola dumerili,Greater amberjack,True,35,35,18300.13,True,True,exact name,GRAMBERGM;GRAMBERSATLC,,True
+139,HYZ,Halocynthia roretzi,Red oyas,True,67,41,18290.879999999997,True,False,no match (exact name and WoRMS tried),,,False
+140,TXK,Takifugu rubripes,Tiger pufferfish,True,64,41,17915.0,True,True,exact name,JPUFFIMKB;JPUFFSOJECSSI,,True
+141,SWX,Algae,Algae NEI,False,56,41,17726.38,True,False,,,,False
+142,CHI,Oncorhynchus tshawytscha,Chinook(=Spring=King) salmon,True,41,41,16097.0,True,False,no match (exact name and WoRMS tried),,,False
+143,FCH,Leptobarbus hoevenii,Hoven's carp,True,44,41,15988.44,True,False,no match (exact name and WoRMS tried),,,False
+144,SFL,Sebastes schlegelii,Korean rockfish,True,29,29,14513.18,True,False,no match (exact name and WoRMS tried),,,False
+145,NIP,Lates niloticus,Nile perch,True,30,30,14000.0,True,False,no match (exact name and WoRMS tried),,,False
+146,COD,Gadus morhua,Atlantic cod,True,37,37,13341.518,True,True,exact name,COD1F-XIV;COD1IN;CODBA2224;CODBA2532;CODGB;CODGOM;CODICE;CODIIIaW-IV-VIId;CODNEAR;CODVIa,COD1F-XIV;COD1IN;CODBA2224;CODBA2532;CODICE;CODIIIaW-IV-VIId;CODNEAR;CODVIa,True
+147,UPY,Pseudoplatystoma spp,Sorubims NEI,False,15,15,13008.689999999999,True,False,,,,False
+148,CSO,Piaractus mesopotamicus,Pacu,True,30,30,12374.86,True,False,no match (exact name and WoRMS tried),,,False
+149,TRO,Salmo spp,Trouts NEI,False,75,41,11316.36,True,False,,,,False
+150,FSN,Channa spp,Snakeheads(=Murrels) NEI,False,60,41,11195.17,True,False,,,,False
+151,OST,Ostreidae,Flat and cupped oysters NEI,False,75,41,11125.380000000001,True,False,,,,False
+152,PRS,Protosalanx chinensis,Clearhead icefish,True,22,22,11078.0,True,False,no match (exact name and WoRMS tried),,,False
+153,FOT,Eleutheronema tetradactylum,Fourfinger threadfin,True,32,32,11037.509,True,False,no match (exact name and WoRMS tried),,,False
+154,TZO,Takifugu obscurus,Obscure pufferfish,True,22,22,10605.0,True,False,no match (exact name and WoRMS tried),,,False
+155,URC,Strongylocentrotus spp,Sea urchins NEI,False,24,24,10350.843,True,False,,,,False
+156,MYN,Hemibagrus nemurus,Green catfish,True,32,32,10112.12,True,False,no match (exact name and WoRMS tried),,,False
+157,MOF,Mollusca,Freshwater molluscs NEI,False,50,40,8594.073,True,False,,,,False
+158,OSH,Ex Pinctada spp,Pearl oyster shells NEI,False,69,41,8295.848,True,False,,,,False
+159,BXH,Brycon spp,,False,15,15,8269.529999999999,True,False,,,,False
+160,FAB,Puntius spp,Asian barbs NEI,False,16,16,8209.0,True,False,,,,False
+161,MSL,Perna perna,South American rock mussel,True,36,36,7761.56,True,False,no match (exact name and WoRMS tried),,,False
+162,SBF,Thunnus maccoyii,Southern bluefin tuna,True,33,33,7261.0,True,True,exact name,SBT,,True
+163,PUS,Systomus sarana,Olive barb,True,16,16,7245.0,True,False,no match (exact name and WoRMS tried),,,False
+164,TLR,Coptodon rendalli,Redbreast tilapia,True,40,40,7054.6,True,False,no match (exact name and WoRMS tried),,,False
+165,ACH,Salvelinus alpinus,Arctic char,True,42,41,6925.304,True,False,no match (exact name and WoRMS tried),,,False
+166,RES,Lutjanus argentimaculatus,Mangrove red snapper,True,47,41,6593.808,True,False,no match (exact name and WoRMS tried),,,False
+167,RNM,Cirrhinus microlepis,Small scale mud carp,True,20,20,6500.0,True,False,no match (exact name and WoRMS tried),,,False
+168,FCC,Carassius carassius,Crucian carp,True,75,41,6371.8099999999995,True,False,no match (exact name and WoRMS tried),,,False
+169,HTN,Heterotis niloticus,African bonytongue,True,65,41,6336.0,True,False,no match (exact name and WoRMS tried),,,False
+170,SWR,Rhodophyta,Red algae,False,74,40,6167.65,True,False,,,,False
+171,MPN,Metapenaeus monoceros,Speckled shrimp,True,16,16,6030.0,True,False,no match (exact name and WoRMS tried),,,False
+172,OGN,Gymnarchus niloticus,Aba,True,30,30,6000.0,True,False,no match (exact name and WoRMS tried),,,False
+173,MUF,Mugil cephalus,Flathead grey mullet,True,75,41,5933.986,True,False,no match (exact name and WoRMS tried),,,False
+174,MTV,Mactra quadrangularis,Globose clam,True,26,18,5926.325,True,False,no match (exact name and WoRMS tried),,,False
+175,ONP,Papyrocranus afer,Reticulate knifefish,True,27,27,5800.0,True,False,no match (exact name and WoRMS tried),,,False
+176,MTN,Monostroma nitidum,Green laver,True,51,41,5636.786,True,False,no match (exact name and WoRMS tried),,,False
+177,YTC,Seriola lalandi,Yellowtail amberjack,True,11,11,5617.91,False,False,,,,False
+178,ORM,Oreochromis macrochir,Longfin tilapia,True,38,38,5450.0,True,False,no match (exact name and WoRMS tried),,,False
+179,LJH,Lutjanus johnii,John's snapper,True,22,22,5444.13,True,False,no match (exact name and WoRMS tried),,,False
+180,PCA,Plecoglossus altivelis,Ayu sweetfish,True,75,41,5367.425,True,False,no match (exact name and WoRMS tried),,,False
+181,PRJ,Probarbus jullieni,Isok barb,True,25,25,5200.0,True,False,no match (exact name and WoRMS tried),,,False
+182,KII,Codium fragile,Fragile codium,True,20,20,5197.326,True,False,no match (exact name and WoRMS tried),,,False
+183,RPG,Pagrus pagrus,Red porgy,True,22,22,5191.069,True,True,exact name,RPORGYSATLC,,True
+184,FGO,Helostoma temminckii,Kissing gourami,True,75,41,5092.95,True,False,no match (exact name and WoRMS tried),,,False
+185,COC,Cerastoderma edule,Common edible cockle,True,41,41,5013.67,True,False,no match (exact name and WoRMS tried),,,False
+186,UVU,Ulva lactuca,Sea lettuce,True,3,3,5008.0,False,False,,,,False
+187,ELE,Anguilla anguilla,European eel,True,75,41,4958.634,True,False,no match (exact name and WoRMS tried),,,False
+188,QMG,Prochilodus magdalenae,Magdalena River prochilodus,True,7,7,4945.0,False,False,,,,False
+189,SIZ,Spirulina spp,Spirulina NEI,False,15,15,4909.564,True,False,,,,False
+190,PNI,Penaeus indicus,Indian white prawn,True,55,41,4696.782,True,False,no match (exact name and WoRMS tried),,,False
+191,SSX,Ascidiacea,Ascidiaceans NEI,False,41,41,4594.11,True,False,,,,False
+192,TRZ,Pseudocaranx dentex,White trevally,True,51,41,4500.0,True,True,exact name,TREVALLYTRE7,,True
+193,WHF,Coregonus spp,Whitefishes NEI,False,75,41,4363.0,True,False,,,,False
+194,CTG,Ruditapes decussatus,Grooved carpet shell,True,44,41,4313.415,True,False,no match (exact name and WoRMS tried),,,False
+195,CHA,Characidae,Characins NEI,False,36,36,4300.0,True,False,,,,False
+196,FPP,Sander lucioperca,Pike-perch,True,75,41,4269.326,True,False,no match (exact name and WoRMS tried),,,False
+197,STA,Oreochromis andersonii,Three spotted tilapia,True,48,41,4159.0,True,False,no match (exact name and WoRMS tried),,,False
+198,XHC,Heterobranchus longifilis x Clarias gariepinus,"Hetero-Clarias catfish, hybrid",False,24,24,4100.714,True,False,,,,False
+199,CSY,Synodontis spp,Upsidedown catfishes,False,34,34,4100.0,True,False,,,,False
+200,MUC,Cirrhinus molitorella,Mud carp,True,75,41,4010.46,True,False,no match (exact name and WoRMS tried),,,False
+201,MCL,Anadara kagoshimensis,Half-crenated ark,True,7,7,3979.605,False,False,,,,False
+202,DSE,Distichodus spp,Grass-eaters NEI,False,26,26,3900.0,True,False,,,,False
+203,EXF,Epinephelus fuscoguttatus x E. lanceolatus,"Tiger-dragon grouper, hybrid",False,6,6,3899.1400000000003,False,False,,,,False
+204,CIV,Citharinus spp,Citharinus NEI,False,30,30,3800.0,True,False,,,,False
+205,PBA,Penaeus merguiensis,Banana prawn,True,63,41,3694.27,True,False,no match (exact name and WoRMS tried),,,False
+206,YTL,Seriola rivoliana,Longfin yellowtail,True,20,20,3693.0,True,False,no match (exact name and WoRMS tried),,,False
+207,YUX,Scylla spp,,False,14,14,3689.0,False,False,,,,False
+208,POO,Trachinotus blochii,Snubnose pompano,True,31,31,3659.373,True,False,no match (exact name and WoRMS tried),,,False
+209,FRX,Rutilus spp,Roaches NEI,False,35,35,3593.19,True,False,,,,False
+210,ACB,Anadara broughtonii,Inflated ark,True,50,41,3585.232,True,False,no match (exact name and WoRMS tried),,,False
+211,LXZ,Leporinus spp,,False,15,15,3524.3,True,False,,,,False
+212,TQY,Atrina spp,Pen shells NEI,False,22,22,3468.344,True,False,,,,False
+213,PQZ,Pangasius djambal,,True,1,1,3373.16,False,False,,,,False
+214,PLL,Prochilodus lineatus,Streaked prochilod,True,17,17,3340.2799999999997,True,False,no match (exact name and WoRMS tried),,,False
+215,SLV,Panulirus spp,Tropical spiny lobsters NEI,False,31,31,3275.695,True,False,,,,False
+216,PSM,Hypomesus olidus,Pond smelt,True,22,22,3274.0,True,False,no match (exact name and WoRMS tried),,,False
+217,TGH,Trichopodus trichopterus,Three spot gourami,True,4,4,3167.85,False,False,,,,False
+218,CAU,Caulerpa spp,Caulerpa seaweeds,False,75,41,3159.7850000000003,True,False,,,,False
+219,ZHB,Hoplobatrachus chinensis,East Asian bullfrog,True,48,40,3106.0,True,False,no match (exact name and WoRMS tried),,,False
+220,HED,Hepsetus odoe,Kafue pike,True,28,28,3100.0,True,False,no match (exact name and WoRMS tried),,,False
+221,SBH,Morone chrysops x M. saxatilis,"Striped bass, hybrid",False,39,39,3041.8,True,False,,,,False
+222,TAR,Megalops atlanticus,Tarpon,True,7,7,3000.0,False,False,,,,False
+223,TRE,Caranx spp,"Jacks, crevalles NEI",False,27,27,2991.033,True,False,,,,False
+224,UYH,Ulva spp,Sea lettuces NEI,False,23,23,2973.975,True,False,,,,False
+225,SLX,Salmoniformes (=Salmonoidei),Salmonoids NEI,False,32,32,2950.61,True,False,,,,False
+226,BZH,Brycon amazonicus,,True,26,26,2906.399,True,False,no match (exact name and WoRMS tried),,,False
+227,CHR,Salvelinus spp,Chars NEI,False,43,41,2839.59,True,False,,,,False
+228,HXP,Hypophthalmichthys spp,"Silver, bighead carps NEI",False,21,21,2702.961,True,False,,,,False
+229,TRS,Salmo trutta,Sea trout,True,75,41,2674.51,True,False,no match (exact name and WoRMS tried),,,False
+230,OBL,Osteobrama belangeri,Manipur osteobrama,True,19,19,2637.0,True,False,no match (exact name and WoRMS tried),,,False
+231,ABP,Haliotis midae,Perlemoen abalone,True,32,32,2473.49,True,True,exact name,SAABALONESA,,True
+232,QRX,Parachanna spp,Parachanna snakeheads NEI,False,35,35,2410.0,True,False,,,,False
+233,OAL,Solea senegalensis,Senegalese sole,True,20,20,2377.722,True,False,no match (exact name and WoRMS tried),,,False
+234,FBM,Abramis brama,Freshwater bream,True,42,39,2273.093,True,False,no match (exact name and WoRMS tried),,,False
+235,WIX,Heterobranchus spp,Heterobranchus catfish NEI,False,5,5,2229.0,False,False,,,,False
+236,OYF,Ostrea edulis,European flat oyster,True,75,41,2188.284,True,False,no match (exact name and WoRMS tried),,,False
+237,FOK,Aquarana catesbeiana,American bull frog,True,54,39,2151.219,True,False,no match (exact name and WoRMS tried),,,False
+238,STB,Morone saxatilis,Striped bass,True,10,10,2144.586,False,False,,,,False
+239,SVF,Salvelinus fontinalis,Brook trout,True,39,39,2105.783,True,False,no match (exact name and WoRMS tried),,,False
+240,PRL,Prochilodus spp,Prochilods NEI,False,53,41,2078.212,True,False,,,,False
+241,ARP,Arapaima gigas,Arapaima,True,29,29,2061.9719999999998,True,False,no match (exact name and WoRMS tried),,,False
+242,MOL,Mollusca,Marine molluscs NEI,False,75,41,2056.104,True,False,,,,False
+243,MYA,Mytilus planulatus,Australian mussel,True,41,41,2028.0,True,False,no match (exact name and WoRMS tried),,,False
+244,PIN,Oncorhynchus gorbuscha,Pink(=Humpback) salmon,True,6,6,2005.0,False,False,,,,False
+245,FPI,Esox lucius,Northern pike,True,75,41,2003.253,True,False,no match (exact name and WoRMS tried),,,False
+246,FCX,Crustacea,Freshwater crustaceans NEI,False,5,5,2000.0,False,False,,,,False
+247,MLM,Acanthopagrus schlegelii,Blackhead seabream,True,51,41,1950.091,True,False,no match (exact name and WoRMS tried),,,False
+248,OIH,Oreochromis shiranus,Tilapia shiranus,True,14,14,1950.0,False,False,,,,False
+249,PNS,Penaeus stylirostris,Blue shrimp,True,52,41,1918.312,True,False,no match (exact name and WoRMS tried),,,False
+250,UEC,Capsosiphon fulvescens,,True,53,36,1748.071,True,False,no match (exact name and WoRMS tried),,,False
+251,WAA,Wallago attu,Wallago,True,16,16,1721.0,True,False,no match (exact name and WoRMS tried),,,False
+252,CIJ,Coregonus peled,Peled,True,22,22,1720.3,True,False,no match (exact name and WoRMS tried),,,False
+253,ROG,Rohtee ogilbii,Vatani rohtee,True,5,5,1715.8,False,False,,,,False
+254,HAL,Hippoglossus hippoglossus,Atlantic halibut,True,28,28,1637.517,True,True,exact name,ATHAL3NOPs4VWX5Zc;ATHAL5YZ,,True
+255,DIA,Actinopterygii,Diadromous fishes NEI,False,5,5,1544.95,False,False,,,,False
+256,AMX,Seriola spp,Amberjacks NEI,False,32,32,1410.996,True,False,,,,False
+257,SOM,Silurus glanis,Wels(=Som) catfish,True,41,41,1395.377,True,False,no match (exact name and WoRMS tried),,,False
+258,CNP,Channa punctata,Spotted snakehead,True,16,16,1395.0,True,False,no match (exact name and WoRMS tried),,,False
+259,HFC,Holothuria scabra,Sandfish,True,17,17,1393.26,True,False,no match (exact name and WoRMS tried),,,False
+260,CWG,Carassius gibelio,Prussian carp,True,8,8,1351.66,False,False,,,,False
+261,SNA,Lutjanus spp,Snappers NEI,False,44,41,1342.4,True,False,,,,False
+262,GEC,Panopea generosa,Pacific geoduck,True,26,26,1303.18,True,False,no match (exact name and WoRMS tried),,,False
+263,BMZ,Mystus nigriceps,,True,2,2,1235.04,False,False,,,,False
+264,ULX,Limnospira maxima,,True,17,17,1138.242,True,False,no match (exact name and WoRMS tried),,,False
+265,FSH,Ex Unionidae,Freshwater mussel shells,False,45,40,1125.413,True,False,,,,False
+266,KNA,Channa marulius,Great snakehead,True,16,16,1116.0,True,False,no match (exact name and WoRMS tried),,,False
+267,PNM,Pinctada margaritifera,Blacklip pearl oyster,True,34,34,1104.0,True,False,no match (exact name and WoRMS tried),,,False
+268,OGZ,Crassostrea tulipa,Gasar cupped oyster,True,25,25,1087.4,True,False,no match (exact name and WoRMS tried),,,False
+269,ONN,Notopterus notopterus,Bronze featherback,True,16,16,1006.0,True,False,no match (exact name and WoRMS tried),,,False
+270,UDC,Pseudoplatystoma corruscans,Spotted sorubim,True,24,24,1000.0,True,False,no match (exact name and WoRMS tried),,,False
+271,KQE,Caulerpa lentillifera,Small seagrape,True,6,6,900.0,False,False,,,,False
+272,NGR,Atropus armatus,Longfin trevally,True,4,4,896.1,False,False,,,,False
+273,FPE,Perca fluviatilis,European perch,True,35,35,884.704,True,False,no match (exact name and WoRMS tried),,,False
+274,FTE,Tinca tinca,Tench,True,75,41,857.021,True,False,no match (exact name and WoRMS tried),,,False
+275,ABF,Haliotis rufescens,Red abalone,True,32,32,830.031,True,False,no match (exact name and WoRMS tried),,,False
+276,BSX,Serranidae,"Groupers, seabasses NEI",False,35,35,796.25,True,False,,,,False
+277,OLF,Oplegnathus fasciatus,,True,8,8,783.877,False,False,,,,False
+278,HWU,Hoplias malabaricus,Trahira,True,21,21,750.57,True,False,no match (exact name and WoRMS tried),,,False
+279,GCA,Gracila albomarginata,Masked grouper,True,4,4,750.0,False,False,,,,False
+280,PLN,Coregonus lavaretus,European whitefish,True,33,33,745.23,True,False,no match (exact name and WoRMS tried),,,False
+281,FIN,Actinopterygii,Finfishes NEI,False,31,31,715.92,True,False,,,,False
+282,GDJ,Gerreidae,"Mojarras, etc. NEI",False,6,6,708.945,False,False,,,,False
+283,SZH,Sparidentex hasta,Sobaity seabream,True,28,28,676.12,True,False,no match (exact name and WoRMS tried),,,False
+284,FEW,Fusitriton oregonensis,Oregon triton,True,4,4,662.42,False,False,,,,False
+285,SNX,Lutjanidae,"Snappers, jobfishes NEI",False,34,34,659.464,True,False,,,,False
+286,CHC,Choromytilus chorus,Choro mussel,True,59,41,622.0,True,False,no match (exact name and WoRMS tried),,,False
+287,CSR,Chrysichthys nigrodigitatus,Bagrid catfish,True,51,40,612.0,True,False,no match (exact name and WoRMS tried),,,False
+288,FFX,Monacanthidae,"Filefishes, leatherjackets NEI",False,26,26,589.827,True,False,,,,False
+289,OYM,Crassostrea rhizophorae,Mangrove cupped oyster,True,58,41,536.1,True,False,no match (exact name and WoRMS tried),,,False
+290,JJM,Trachurus japonicus,Japanese jack mackerel,True,55,41,500.0,True,True,exact name,JMACKPJPN;JMACKTSST,,True
+291,MSC,Aulacomya atra,Cholga mussel,True,42,37,494.1,True,False,no match (exact name and WoRMS tried),,,False
+292,MCP,Maccullochella peelii,Murray cod,True,21,21,482.0,True,False,no match (exact name and WoRMS tried),,,False
+293,APB,Acipenser baerii,Siberian sturgeon,True,29,29,481.79,True,False,no match (exact name and WoRMS tried),,,False
+294,WVI,Alitta virens (formerly Nereis virens),King ragworm,False,40,40,470.0,True,False,,,,False
+295,PTE,Pteria penguin,Penguin wing oyster,True,20,20,447.91,True,False,no match (exact name and WoRMS tried),,,False
+296,LQX,Saccharina latissima,Sea belt,True,17,17,446.448,True,False,no match (exact name and WoRMS tried),,,False
+297,NCC,Chitala chitala,Clown knifefish,True,16,16,431.0,True,False,no match (exact name and WoRMS tried),,,False
+298,CLV,Veneridae,Venus clams NEI,False,21,21,428.404,True,False,,,,False
+299,MPV,Chromileptes altivelis,Humpback grouper,True,16,16,427.192,True,False,no match (exact name and WoRMS tried),,,False
+300,SCN,Siganus canaliculatus,White-spotted spinefoot,True,25,25,418.893,True,False,no match (exact name and WoRMS tried),,,False
+301,OEA,Oreochromis aureus,Blue tilapia,True,52,41,408.1,True,False,no match (exact name and WoRMS tried),,,False
+302,SOL,Solea solea,Common sole,True,47,41,378.352,True,True,exact name,SOLECS;SOLEIIIa-2224;SOLENS;SOLEVIIIab;SOLEVIId;SOLEVIIe,SOLECS;SOLEIIIa-2224;SOLENS;SOLEVIIIab;SOLEVIId;SOLEVIIe,True
+303,LBM,Labeo dussumieri,,True,16,16,378.0,True,False,no match (exact name and WoRMS tried),,,False
+304,CRP,Cherax quadricarinatus,Red claw crayfish,True,37,37,374.267,True,False,no match (exact name and WoRMS tried),,,False
+305,HZP,Haematococcus pluvialis,,True,19,19,358.0,True,False,no match (exact name and WoRMS tried),,,False
+306,AXF,Psalidodon fasciatus,Banded astyanax,True,14,14,355.69,False,False,,,,False
+307,DOM,Dormitator latifrons,Pacific fat sleeper,True,36,36,350.0,True,False,no match (exact name and WoRMS tried),,,False
+308,SAH,Sarotherodon melanotheron,Blackchin tilapia,True,25,25,341.0,True,False,no match (exact name and WoRMS tried),,,False
+309,ETS,Etroplus suratensis,Pearlspot,True,17,17,330.0,True,False,no match (exact name and WoRMS tried),,,False
+310,PNT,Penaeus schmitti,Southern white shrimp,True,20,20,330.0,True,False,no match (exact name and WoRMS tried),,,False
+311,PNU,Penaeus subtilis,Southern brown shrimp,True,2,2,330.0,False,False,,,,False
+312,KQT,Caulerpa sertularioides,Green sea feather,True,6,6,322.99,False,False,,,,False
+313,MXK,Meretrix casta,Backwater hard clam,True,1,1,322.0,False,False,,,,False
+314,EIF,Hyporthodus septemfasciatus,Convict grouper,True,27,27,319.342,True,False,no match (exact name and WoRMS tried),,,False
+315,SPI,Siganus spp,Spinefeet(=Rabbitfishes) NEI,False,37,37,319.31,True,False,,,,False
+316,CAF,Ictalurus spp,Catfishes NEI,False,55,40,311.965,True,False,,,,False
+317,GBM,Oxyeleotris marmorata,Marble goby,True,41,41,309.86,True,False,no match (exact name and WoRMS tried),,,False
+318,BCM,Brycon moorei,Dorada,True,14,14,300.0,False,False,,,,False
+319,OCH,Ostrea chilensis,Chilean oyster,True,75,41,299.0,True,False,no match (exact name and WoRMS tried),,,False
+320,CGO,Carassius auratus,Goldfish,True,75,41,290.18,True,False,no match (exact name and WoRMS tried),,,False
+321,XCU,Monopterus cuchia,Cuchia,True,5,5,284.0,False,False,,,,False
+322,APG,Acipenser gueldenstaedtii,Danube sturgeon(=Osetr),True,24,24,280.83,True,False,no match (exact name and WoRMS tried),,,False
+323,AYS,"Astacidae, Cambaridae",Euro-American crayfishes NEI,False,42,41,276.14,True,False,,,,False
+324,GXO,Gracilariopsis longissima,Warty gracilaria,True,71,41,242.125,True,False,no match (exact name and WoRMS tried),,,False
+325,HIX,Hilsa kelee,Kelee shad,True,25,25,238.0,True,False,no match (exact name and WoRMS tried),,,False
+326,ENI,Epinephelus coioides,Orange-spotted grouper,True,26,26,225.503,True,False,no match (exact name and WoRMS tried),,,False
+327,LJS,Lutjanus guttatus,Spotted rose snapper,True,20,20,220.0,True,False,no match (exact name and WoRMS tried),,,False
+328,CLS,Mya arenaria,Sand gaper,True,36,36,210.5,True,False,no match (exact name and WoRMS tried),,,False
+329,MAS,Scomber japonicus,Pacific chub mackerel,True,20,20,206.586,True,True,exact name,CMACKPCOAST;CMACKPJPN;CMACKTSST,,True
+330,IGX,Cichla spp,,False,14,14,205.83,False,False,,,,False
+331,BGX,Pomadasys spp,,False,4,4,205.75,False,False,,,,False
+332,FDQ,Sperata seenghala,,True,9,9,200.0,False,False,,,,False
+333,TLL,Oreochromis spilurus,Sabaki tilapia,True,34,34,200.0,True,False,no match (exact name and WoRMS tried),,,False
+334,QWX,Sargassum spp,,False,9,9,198.985,False,False,,,,False
+335,MUB,Mugil liza,Lebranche mullet,True,11,11,190.0,False,False,,,,False
+336,FRO,Rutilus rutilus,Roach,True,40,40,189.37,True,False,no match (exact name and WoRMS tried),,,False
+337,ELX,Anguilla spp,River eels NEI,False,75,41,186.47,True,False,,,,False
+338,PTB,Barbus barbus,Barbel,True,18,18,180.0,True,False,no match (exact name and WoRMS tried),,,False
+339,DOD,Konosirus punctatus,Dotted gizzard shad,True,19,19,171.0,True,False,no match (exact name and WoRMS tried),,,False
+340,POM,Trachinotus carolinus,Florida pompano,True,20,20,170.4,True,False,no match (exact name and WoRMS tried),,,False
+341,CHE,Oncorhynchus masou,Masu(=Cherry) salmon,True,11,11,165.942,False,False,,,,False
+342,QOF,Scortum barcoo,Barcoo grunter,True,13,13,160.575,False,False,,,,False
+343,GZG,Gracilaria gracilis,Slender wart weed,True,9,9,155.584,False,False,,,,False
+344,ELA,Anguilla rostrata,American eel,True,8,8,151.0,False,False,,,,False
+345,OKB,Ompok bimaculatus,Butter catfish,True,4,4,150.0,False,False,,,,False
+346,MGS,Mugil spp,,False,6,6,147.5,False,False,,,,False
+347,COB,Umbrina cirrosa,Shi drum,True,19,19,136.0,True,False,no match (exact name and WoRMS tried),,,False
+348,SWG,Chlorophyceae,Green algae,False,28,28,134.116,True,False,,,,False
+349,LJT,Lutjanus erythropterus,Crimson snapper,True,9,9,129.636,False,False,,,,False
+350,BVF,Bagridae,Bagrid catfishes NEI,False,8,8,121.065,False,False,,,,False
+351,CEW,Elops hawaiensis,Hawaiian ladyfish,True,2,2,119.12,False,False,,,,False
+352,DOK,Cladosiphon okamuranus,,True,17,17,110.0,True,False,no match (exact name and WoRMS tried),,,False
+353,YWF,Acanthopagrus latus,Yellowfin seabream,True,6,6,109.455,False,False,,,,False
+354,HEL,Heterobranchus longifilis,Sampa,True,27,27,106.0,True,False,no match (exact name and WoRMS tried),,,False
+355,MPE,Metapenaeus ensis,Greasyback shrimp,True,69,41,100.242,True,False,no match (exact name and WoRMS tried),,,False
+356,PTP,Tor putitora,Putitor mahseer,True,9,9,100.0,False,False,,,,False
+357,WKX,Cynoscion spp,Weakfishes NEI,False,1,1,99.843,False,False,,,,False
+358,TZD,Tor tambra,Semah mahseer,True,4,4,98.07,False,False,,,,False
+359,MXW,Pimelodus spp,,False,8,8,90.0,False,False,,,,False
+360,TUG,Chelonia mydas,Green turtle,True,32,29,90.0,True,False,no match (exact name and WoRMS tried),,,False
+361,SCO,Scorpaenidae,"Scorpionfishes, redfishes NEI",False,20,20,89.963,True,False,,,,False
+362,EWF,Epinephelus fuscoguttatus,Brown-marbled grouper,True,19,19,85.44,True,False,no match (exact name and WoRMS tried),,,False
+363,HCX,Meretrix spp,Hard clams NEI,False,3,3,82.35,False,False,,,,False
+364,JZT,Meristotheca senegalense,,True,6,6,80.0,False,False,,,,False
+365,CMR,Carcinus aestuarii,Mediterranean shore crab,True,13,13,79.243,False,False,,,,False
+366,RQN,Rochia nilotica,Commercial top,True,4,4,77.85,False,False,,,,False
+367,AJC,Alaria esculenta,Babberlocks,True,12,12,77.806,False,False,,,,False
+368,YEG,Mytella guyanensis,Guyana swamp mussel,True,1,1,75.0,False,False,,,,False
+369,SXU,Salminus brasiliensis,Dorado,True,15,15,74.03,True,False,no match (exact name and WoRMS tried),,,False
+370,YHX,Hypsibarbus spp,,False,13,13,72.54,False,False,,,,False
+371,APR,Acipenser ruthenus,Sterlet sturgeon,True,23,23,65.907,True,False,no match (exact name and WoRMS tried),,,False
+372,AJM,Artemia spp,Brine shrimps NEI,False,6,6,64.0,False,False,,,,False
+373,QMR,Prochilodus mariae,,True,19,19,64.0,True,False,no match (exact name and WoRMS tried),,,False
+374,TXV,Takifugu spp,Pufferfishes NEI,False,10,10,60.711,False,False,,,,False
+375,MBM,Macrobrachium malcolmsonii,Monsoon river prawn,True,18,18,60.0,True,False,no match (exact name and WoRMS tried),,,False
+376,MXY,Macrocystis pyrifera,Giant kelp,True,14,14,57.72,False,False,,,,False
+377,TAI,Megalops cyprinoides,Indo-Pacific tarpon,True,1,1,57.72,False,False,,,,False
+378,WCC,Cherax cainii,Smooth marron crayfish,True,41,41,52.4,True,False,no match (exact name and WoRMS tried),,,False
+379,EPS,Centropomus pectinatus,Tarpon snook,True,3,3,50.0,False,False,,,,False
+380,DZS,Haliotis iris,Rainbow abalone,True,22,22,45.0,True,True,exact name,PAUANPAU5A;PAUAPAU5B;PAUAPAU5D;PAUAPAU7;PAUASPAU5A,,True
+381,OIT,Oreochromis tanganicae,,True,12,12,45.0,False,False,,,,False
+382,CKM,Micropogonias furnieri,Whitemouth croaker,True,10,10,44.0,False,False,,,,False
+383,TLZ,Coptodon zillii,Redbelly tilapia,True,38,38,42.01,True,False,no match (exact name and WoRMS tried),,,False
+384,HUH,Huso huso,Beluga,True,21,21,40.59,True,False,no match (exact name and WoRMS tried),,,False
+385,NUR,Panulirus ornatus,Ornate spiny lobster,True,1,1,38.47,False,False,,,,False
+386,ITM,Ameiurus melas,Black bullhead,True,59,39,35.2,True,False,no match (exact name and WoRMS tried),,,False
+387,MAR,Epinephelus malabaricus,Malabar grouper,True,18,18,34.13,True,False,no match (exact name and WoRMS tried),,,False
+388,FLU,Protopterus spp,African lungfishes,False,5,5,33.0,False,False,,,,False
+389,TQM,Atrina maura,Maura pen shell,True,1,1,30.27,False,False,,,,False
+390,HJF,Hemichromis fasciatus,Banded jewelfish,True,18,18,30.0,True,False,no match (exact name and WoRMS tried),,,False
+391,LRN,Clarias ngamensis,African blunttooth catfish,True,5,5,30.0,False,False,,,,False
+392,OYH,Ostrea conchaphila,Olympia oyster,True,59,30,30.0,True,False,no match (exact name and WoRMS tried),,,False
+393,SAR,Sarotherodon galilaeus,Mango tilapia,True,27,27,30.0,True,False,no match (exact name and WoRMS tried),,,False
+394,YRD,Nodipecten nodosus,Lion's paw,True,11,11,30.0,False,False,,,,False
+395,KNJ,Cyclina sinensis,Oriental cyclina,True,60,37,28.897,True,False,no match (exact name and WoRMS tried),,,False
+396,JAX,Trachurus spp,Jack and horse mackerels NEI,False,13,13,28.25,False,False,,,,False
+397,EMO,Plectropomus leopardus,Leopard coralgrouper,True,4,4,27.372000000000003,False,False,,,,False
+398,LQD,Laminaria digitata,Tangle,True,12,12,25.0,False,False,,,,False
+399,BSC,Pagrus caeruleostictus,Bluespotted seabream,True,4,4,24.0,False,False,,,,False
+400,AAA,Acipenser naccarii,Adriatic sturgeon,True,11,11,23.331,False,False,,,,False
+401,SCE,Pecten maximus,Great Atlantic scallop,True,40,40,22.43,True,False,no match (exact name and WoRMS tried),,,False
+402,EEN,Epinephelus lanceolatus,Giant grouper,True,12,12,21.247,False,False,,,,False
+403,ARM,Arenicola marina,Blow lugworm,True,7,7,20.0,False,False,,,,False
+404,IWY,Ichthyoelephas longirostris,,True,5,5,20.0,False,False,,,,False
+405,QVC,Pseudoplatystoma magdaleniatum,,True,5,5,20.0,False,False,,,,False
+406,GSU,Chrysophrys auratus,Silver seabream,True,45,30,18.912,True,True,exact name,NZSNAPNZ1BOP-HAGU;NZSNAPNZ1ENLD;NZSNAPNZ7;NZSNAPNZ8,,True
+407,CID,Neocaridina denticulata,Sawtooth caridina,True,27,27,18.826,True,False,no match (exact name and WoRMS tried),,,False
+408,FKN,Notopterus spp,Knifefishes,False,45,38,16.0,True,False,,,,False
+409,UKI,Eucheumatopsis isiformis,,True,31,31,16.0,True,False,no match (exact name and WoRMS tried),,,False
+410,HSR,Hoplosternum littorale,Atipa,True,28,28,15.5,True,False,no match (exact name and WoRMS tried),,,False
+411,BLS,Anadara spp,Anadara clams NEI,False,4,4,14.48,False,False,,,,False
+412,CUX,Holothuroidea,Sea cucumbers NEI,False,23,23,13.22,True,False,,,,False
+413,LPB,Megaleporinus obtusidens,,True,14,14,13.2,False,False,,,,False
+414,CSC,Saccostrea cuccullata,Hooded oyster,True,41,41,12.75,True,False,no match (exact name and WoRMS tried),,,False
+415,PVR,Palaemon varians,Atlantic ditch shrimp,True,19,19,12.585,True,False,no match (exact name and WoRMS tried),,,False
+416,TOB,Tor tambroides,Thai mahseer,True,13,13,12.559999999999999,False,False,,,,False
+417,SCD,Portunus pelagicus,Blue swimming crab,True,18,18,12.056,True,False,no match (exact name and WoRMS tried),,,False
+418,BBK,Luciobarbus callensis,Algerian barb,True,31,31,11.64,True,False,no match (exact name and WoRMS tried),,,False
+419,SWA,Diplodus sargus,White seabream,True,30,30,11.530999999999999,True,False,no match (exact name and WoRMS tried),,,False
+420,LXR,Platax orbicularis,Orbicular batfish,True,14,14,11.2,False,False,,,,False
+421,CRD,Pontastacus leptodactylus,Danube crayfish,True,30,30,11.031,True,False,no match (exact name and WoRMS tried),,,False
+422,DXL,Donax trunculus,Truncate donax,True,3,3,11.0,False,False,,,,False
+423,RMQ,Rhamdia quelen,South American catfish,True,36,36,10.1,True,False,no match (exact name and WoRMS tried),,,False
+424,AUO,Auchenoglanis occidentalis,Bubu,True,12,12,10.0,False,False,,,,False
+425,CDT,Cherax destructor,Yabby crayfish,True,40,40,10.0,True,False,no match (exact name and WoRMS tried),,,False
+426,HLT,Haliotis tuberculata,Tuberculate abalone,True,19,19,10.0,True,False,no match (exact name and WoRMS tried),,,False
+427,GRX,Haemulidae (=Pomadasyidae),"Grunts, sweetlips NEI",False,1,1,9.765,False,False,,,,False
+428,HUC,Hucho hucho,Huchen,True,22,22,9.024,True,False,no match (exact name and WoRMS tried),,,False
+429,ROB,Centropomus spp,Snooks(=Robalos) NEI,False,15,15,8.5,True,False,,,,False
+430,PAM,Polyodon spathula,Mississippi paddlefish,True,14,14,8.299,False,False,,,,False
+431,RAE,Solen marginatus,European razor clam,True,3,3,7.09,False,False,,,,False
+432,GJK,Gigartina skottsbergii,Skottsberg's gigartina,True,4,4,7.0,False,False,,,,False
+433,NQT,Anadara tuberculosa,Black ark,True,18,18,7.0,True,False,no match (exact name and WoRMS tried),,,False
+434,TLV,Thymallus thymallus,Grayling,True,24,24,6.5,True,False,no match (exact name and WoRMS tried),,,False
+435,FID,Leuciscus idus,Orfe(=Ide),True,16,16,6.22,True,False,no match (exact name and WoRMS tried),,,False
+436,BFS,Barbonymus schwanefeldii,Tinfoil barb,True,13,13,6.15,False,False,,,,False
+437,CRU,Crustacea,Marine crustaceans NEI,False,35,35,5.927,True,False,,,,False
+438,MGC,Chelon ramada,Thinlip grey mullet,True,10,10,5.589,False,False,,,,False
+439,CHX,Cichlasoma spp,Cichlasoma NEI,False,17,17,5.516,True,False,,,,False
+440,SCH,Argopecten ventricosus,Pacific calico scallop,True,18,18,5.512,True,False,no match (exact name and WoRMS tried),,,False
+441,BNM,Brycon melanopterus,,True,6,6,5.0,False,False,,,,False
+442,EPG,Centropomus nigrescens,Black snook,True,7,7,5.0,False,False,,,,False
+443,FGI,Pelophylax ridibundus,European green frog,True,16,16,5.0,True,False,no match (exact name and WoRMS tried),,,False
+444,NXI,Caranx ignobilis,Giant trevally,True,9,9,4.873,False,False,,,,False
+445,CAG,Kryptopterus spp,Glass catfishes,False,4,4,4.84,False,False,,,,False
+446,YSF,Paralichthys californicus,California flounder,True,1,1,4.721,False,False,,,,False
+447,MGA,Chelon auratus,Golden grey mullet,True,1,1,4.325,False,False,,,,False
+448,FPY,Perca flavescens,American yellow perch,True,20,20,4.1,True,False,no match (exact name and WoRMS tried),,,False
+449,DQX,Dorosoma spp,Gizzard shad NEI,False,1,1,3.78,False,False,,,,False
+450,FLX,Pleuronectiformes,Flatfishes NEI,False,13,13,3.767,False,False,,,,False
+451,VUC,Venerupis corrugata,Corrugated venus,True,30,30,3.463,True,False,no match (exact name and WoRMS tried),,,False
+452,GAS,Gastropoda,Gastropods NEI,False,13,13,3.383,False,False,,,,False
+453,LMS,Panulirus polyphagus,Mud spiny lobster,True,44,41,3.355,True,False,no match (exact name and WoRMS tried),,,False
+454,WEW,Atractoscion nobilis,White weakfish,True,1,1,3.12,False,False,,,,False
+455,RIE,Paralichthys adspersus,Fine flounder,True,13,13,3.11,False,False,,,,False
+456,AAS,Astacus astacus,Noble crayfish,True,29,29,3.098,True,False,no match (exact name and WoRMS tried),,,False
+457,BGJ,Bagrus bajad,Bayad,True,16,16,3.0,True,False,no match (exact name and WoRMS tried),,,False
+458,BOY,Bolinus brandaris,Purple dye murex,True,6,6,3.0,False,False,,,,False
+459,NDN,Larkinia grandis,Grand ark,True,18,18,3.0,True,False,no match (exact name and WoRMS tried),,,False
+460,IGI,Siganus lineatus,Golden-lined spinefoot,True,6,6,2.4,False,False,,,,False
+461,DKX,Tridacna maxima,Elongate giant clam,True,27,27,2.354,True,False,no match (exact name and WoRMS tried),,,False
+462,ABJ,Haliotis discus,Japanese abalone,True,21,21,2.0,True,False,no match (exact name and WoRMS tried),,,False
+463,BCB,Odontesthes bonariensis,Argentinian silverside,True,24,24,2.0,True,False,no match (exact name and WoRMS tried),,,False
+464,CRB,Callinectes sapidus,Blue crab,True,10,10,2.0,False,False,,,,False
+465,CUC,Genypterus chilensis,Red cusk-eel,True,3,3,2.0,False,False,,,,False
+466,FGB,Eleotridae,"Gudgeons, sleepers NEI",False,8,8,2.0,False,False,,,,False
+467,IGF,Siganus fuscescens,Mottled spinefoot,True,6,6,2.0,False,False,,,,False
+468,QQX,Tridacna spp,Giant clams NEI,False,13,13,2.0,False,False,,,,False
+469,REA,Pagrus auriga,Redbanded seabream,True,3,3,2.0,False,False,,,,False
+470,APU,Acipenser sturio,Sturgeon,True,2,2,1.8,False,False,,,,False
+471,DCP,Natantia,Natantian decapods NEI,False,74,40,1.474,True,False,,,,False
+472,TNF,Trachinotus falcatus,Permit,True,1,1,1.4,False,False,,,,False
+473,KRW,Chirostoma spp,,False,1,1,1.387,False,False,,,,False
+474,QFP,Salmo letnica,Ohrid trout,True,5,5,1.28,False,False,,,,False
+475,BYB,Bidyanus bidyanus,Silver perch,True,35,35,1.167,True,False,no match (exact name and WoRMS tried),,,False
+476,VNA,Polititapes aureus,Golden carpet shell,True,18,18,1.13,True,False,no match (exact name and WoRMS tried),,,False
+477,CPR,Palaemon serratus,Common prawn,True,16,16,1.1,True,False,no match (exact name and WoRMS tried),,,False
+478,CHL,Parachromis managuensis,Jaguar guapote,True,34,34,1.08,True,False,no match (exact name and WoRMS tried),,,False
+479,DEP,Dentex gibbosus,Pink dentex,True,9,9,1.0,False,False,,,,False
+480,GOM,Trichogaster spp,Gouramis NEI,False,68,40,1.0,True,False,,,,False
+481,OLX,Polydactylus sexfilis,Sixfinger threadfin,True,14,14,1.0,False,False,,,,False
+482,SLC,Panulirus argus,Caribbean spiny lobster,True,11,11,1.0,False,True,exact name,CSLOBSTERPR;CSLOBSTERSTC;CSLOBSTERSTT_STJ,,False
+483,SNO,Centropomus undecimalis,Common snook,True,7,7,1.0,False,False,,,,False
+484,TGS,Penaeus kerathurus,Caramote prawn,True,19,19,0.949,True,False,no match (exact name and WoRMS tried),,,False
+485,PTS,Leukoma staminea,Pacific littleneck clam,True,40,40,0.9,True,False,no match (exact name and WoRMS tried),,,False
+486,PUQ,Puntioplites bulu,,True,3,3,0.8500000000000001,False,False,,,,False
+487,YMB,Polymesoda bengalensis,Bengali geloina,True,1,1,0.737,False,False,,,,False
+488,FLS,Paralichthys dentatus,Summer flounder,True,1,1,0.659,False,True,exact name,SFLOUNMATLC,,False
+489,SPU,Dicentrarchus punctatus,Spotted seabass,True,15,15,0.629,True,False,no match (exact name and WoRMS tried),,,False
+490,ASU,Leuciscus aspius,Asp,True,24,24,0.6,True,False,no match (exact name and WoRMS tried),,,False
+491,FBU,Lota lota,Burbot,True,12,12,0.56,False,False,,,,False
+492,SHR,Diplodus puntazzo,Sharpsnout seabream,True,26,26,0.5,True,False,no match (exact name and WoRMS tried),,,False
+493,ALR,Alburnus alburnus,Bleak,True,26,26,0.46,True,False,no match (exact name and WoRMS tried),,,False
+494,GLT,Gnathanodon speciosus,Golden trevally,True,15,15,0.365,True,False,no match (exact name and WoRMS tried),,,False
+495,QYP,Pterygoplichthys pardalis,Amazon sailfin catfish,True,18,18,0.354,True,False,no match (exact name and WoRMS tried),,,False
+496,AMS,Artemia salina,Brine shrimp,True,11,11,0.3,False,False,,,,False
+497,SRE,Scardinius erythrophthalmus,Rudd,True,30,30,0.3,True,False,no match (exact name and WoRMS tried),,,False
+498,SNU,Lutjanus russellii,Russell's snapper,True,27,27,0.28,True,False,no match (exact name and WoRMS tried),,,False
+499,IZX,Pinctada spp,Pearl oysters NEI,False,1,1,0.225,False,False,,,,False
+500,WEM,Totoaba macdonaldi,Totoaba,True,1,1,0.223,False,False,,,,False
+501,MAT,Mactridae,Mactra surf clams NEI,False,1,1,0.2,False,False,,,,False
+502,JTP,Atractosteus tropicus,Tropical gar,True,1,1,0.144,False,False,,,,False
+503,CIX,Cichlidae,Cichlids NEI,False,1,1,0.111,False,False,,,,False
+504,MXL,Meretrix lyrata,Lyrate hard clam,True,1,1,0.096,False,False,,,,False
+505,AST,Astronotus spp,Velvety cichlids,False,9,9,0.07,False,False,,,,False
+506,IGA,Siganus argenteus,Streamlined spinefoot,True,2,2,0.05,False,False,,,,False
+507,PFL,Poecilia reticulata,Guppy,True,6,6,0.034,False,False,,,,False
+508,LUH,Squalius cephalus,Chub,True,14,14,0.02,False,False,,,,False
+509,EQI,Ensis siliqua,Sword razor shell,True,1,1,0.01,False,False,,,,False
+510,MUJ,Mytilus californianus,Californian mussel,True,1,1,0.005,False,False,,,,False
+511,QPN,Prochilodus nigricans,Black prochilodus,True,16,16,0.0,True,False,no match (exact name and WoRMS tried),,,False
+512,RYJ,Argyrosomus japonicus,Japanese meagre,True,13,13,0.0,False,False,,,,False
+513,VEV,Venus verrucosa,Warty venus,True,35,35,0.0,True,False,no match (exact name and WoRMS tried),,,False
+514,CDO,Carpiodes carpio,River carpsucker,True,3,3,0.0,False,False,,,,False
+515,KCD,Paralithodes camtschaticus,Red king crab,True,2,2,0.0,False,True,exact name,RKCRABBB;RKCRABNS;RKCRABPI,,False
+516,THQ,Thenus orientalis,Flathead lobster,True,19,19,0.0,True,False,no match (exact name and WoRMS tried),,,False
+517,AGR,Aplodinotus grunniens,Freshwater drum,True,5,5,0.0,False,False,,,,False
+518,PPF,Macrobrachium spp,River prawns NEI,False,19,19,0.0,True,False,,,,False
+519,RSS,Rhabdosargus sarba,Goldlined seabream,True,53,40,0.0,True,False,no match (exact name and WoRMS tried),,,False
+520,BUF,Ictiobus spp,Buffalofishes NEI,False,14,14,0.0,False,False,,,,False
+521,PLM,Plectropomus maculatus,Spotted coralgrouper,True,25,25,0.0,True,False,no match (exact name and WoRMS tried),,,False
+522,CFF,Cephalopholis argus,Peacock hind,True,1,1,0.0,False,False,,,,False
+523,EEA,Epinephelus fasciatus,Blacktip grouper,True,3,3,0.0,False,False,,,,False
+524,IAG,Cilus gilberti,Corvina drum,True,5,5,0.0,False,False,,,,False
+525,LMM,Lepomis macrochirus,Bluegill,True,11,11,0.0,False,False,,,,False
+526,TDS,Tridacna squamosa,Fluted giant clam,True,17,17,0.0,True,False,no match (exact name and WoRMS tried),,,False
+527,TFG,Scatophagus argus,Spotted scat,True,3,3,0.0,False,False,,,,False
+528,CAN,Bagrus spp,Naked catfishes,False,5,5,0.0,False,False,,,,False
+529,BNO,Brycon orbignyanus,,True,11,11,0.0,False,False,,,,False
+530,ABS,Penaeus aztecus,Northern brown shrimp,True,4,4,0.0,False,True,exact name,BRNSHRIMPGM,,False
+531,NMU,Metapenaeopsis novaeguineae,Northern velvet shrimp,True,2,2,0.0,False,False,,,,False
+532,YMX,Polymesoda expansa,Broad geloina,True,8,8,0.0,False,False,,,,False
+533,YFT,Thunnus albacares,Yellowfin tuna,True,14,14,0.0,False,True,exact name,YFINATL;YFINCWPAC;YFINEIO;YFINEPAC,,False
+534,QSC,Aequipecten opercularis,Queen scallop,True,37,37,0.0,True,False,no match (exact name and WoRMS tried),,,False
+535,SOC,Oncorhynchus nerka,Sockeye(=Red) salmon,True,3,3,0.0,False,False,,,,False
+536,ERA,Eremichthys acros,Desert dace,True,2,2,0.0,False,False,,,,False
+537,FSI,Siluriformes (=Siluroidei),Freshwater siluroids NEI,False,38,33,0.0,True,False,,,,False
+538,GPW,Epinephelus aeneus,White grouper,True,1,1,0.0,False,False,,,,False
+539,LUB,Lutjanus sebae,Emperor red snapper,True,8,8,0.0,False,False,,,,False
+540,NUC,Alburnus chalcoides,Danube bleak,True,9,9,0.0,False,False,,,,False
+541,LLO,Lepisosteus osseus,Longnose gar,True,3,3,0.0,False,False,,,,False
+542,GDY,Gelidium amansii,Japanese isinglass,True,10,10,0.0,False,False,,,,False
+543,MJB,Metapenaeopsis barbata,Whiskered velvet shrimp,True,1,1,0.0,False,False,,,,False
+544,KPM,Carpilius maculatus,Clown crab,True,1,1,0.0,False,False,,,,False
+545,LZI,Planiliza subviridis,Greenback mullet,True,1,1,0.0,False,False,,,,False
+546,EWW,Epinephelus longispinis,Longspine grouper,True,1,1,0.0,False,False,,,,False
+547,POB,Parastromateus niger,Black pomfret,True,1,1,0.0,False,False,,,,False
+548,EBP,Ulva prolifera,Dark green nori,True,17,17,0.0,True,False,no match (exact name and WoRMS tried),,,False
+549,EZO,Epinephelus spilotoceps,Foursaddle grouper,True,1,1,0.0,False,False,,,,False
+550,VMH,Crenimugil seheli,Bluespot mullet,True,3,3,0.0,False,False,,,,False
+551,EME,Plectropomus areolatus,Squaretail coralgrouper,True,1,1,0.0,False,False,,,,False
+552,IEW,Plectorhinchus gibbosus,Harry hotlips,True,1,1,0.0,False,False,,,,False
+553,YGX,Polymesoda spp,,False,1,1,0.0,False,False,,,,False
+554,EFK,Epinephelus bleekeri,Duskytail grouper,True,1,1,0.0,False,False,,,,False
+555,EFY,Epinephelus amblycephalus,Banded grouper,True,1,1,0.0,False,False,,,,False
+556,SOO,Solea spp,,False,6,6,0.0,False,False,,,,False
+557,EML,Plectropomus laevis,Blacksaddled coralgrouper,True,1,1,0.0,False,False,,,,False
+558,YLU,Scyllarides squammosus,Blunt slipper lobster,True,1,1,0.0,False,False,,,,False
+559,EWV,Epinephelus faveatus,Barred-chest grouper,True,1,1,0.0,False,False,,,,False
+560,EKN,Acetes indicus,Jawla paste shrimp,True,1,1,0.0,False,False,,,,False
+561,CXS,Caranx sexfasciatus,Bigeye trevally,True,4,4,0.0,False,False,,,,False
+562,RNJ,Seriolina nigrofasciata,Blackbanded trevally,True,1,1,0.0,False,False,,,,False
+563,MIH,Miichthys miiuy,Mi-iuy (brown) croaker,True,56,38,0.0,True,False,no match (exact name and WoRMS tried),,,False
+564,VRA,Variola albimarginata,White-edged lyretail,True,1,1,0.0,False,False,,,,False
+565,NGU,Turrum fulvoguttatum,Yellowspotted trevally,True,1,1,0.0,False,False,,,,False
+566,ESD,Esomus danrica,Flying barb,True,1,1,0.0,False,False,,,,False
+567,NXM,Caranx melampygus,Bluefin trevally,True,1,1,0.0,False,False,,,,False
+568,BOF,Albula vulpes,Bonefish,True,2,2,0.0,False,False,,,,False
+569,ESW,Stolephorus waitei,Spotty-face anchovy,True,1,1,0.0,False,False,,,,False
+570,CAL,Callinectes spp,Callinectes swimcrabs NEI,False,2,2,0.0,False,False,,,,False
+571,NXP,Caranx papuensis,Brassy trevally,True,1,1,0.0,False,False,,,,False
+572,SOX,Soleidae,Soles NEI,False,18,18,0.0,True,False,,,,False
+573,GRL,Pomadasys argenteus,Silver grunt,True,2,2,0.0,False,False,,,,False
+574,ETC,Etelis coruscans,Deepwater longtail red snapper,True,1,1,0.0,False,False,,,,False
+575,TPQ,Megokris granulosus,Coarse shrimp,True,1,1,0.0,False,False,,,,False
+576,LZJ,Lutjanus sanguineus,Humphead snapper,True,1,1,0.0,False,False,,,,False
+577,ULQ,Spirulina subsalsa,Sea spirulina,True,1,1,0.0,False,False,,,,False
+578,NGH,Platycaranx chrysophrys,Longnose trevally,True,1,1,0.0,False,False,,,,False
+579,OIF,Hiatula diphos,Diphos sanguin,True,13,13,0.0,False,False,,,,False
+580,LJV,Lutjanus fulvus,Blacktail snapper,True,1,1,0.0,False,False,,,,False
+581,TZS,Neolissochilus soro,,True,1,1,0.0,False,False,,,,False
+582,KTD,Phalacronotus micronemus,,True,1,1,0.0,False,False,,,,False
+583,DDA,Abudefduf sordidus,Blackspot sergeant,True,1,1,0.0,False,False,,,,False
+584,CLR,Ensis leei,Atlantic jackknife (= Atlantic razor clam),True,5,5,0.0,False,False,,,,False
+585,MJN,Miyakella nepa,Smalleyed squillid mantis shrimp,True,2,2,0.0,False,False,,,,False
+586,LOJ,Panulirus longipes,Longlegged spiny lobster,True,1,1,0.0,False,False,,,,False
+587,SFM,Salmo marmoratus,,True,1,1,0.0,False,False,,,,False
+588,SBQ,Sarcothalia crispata,Leister,True,2,2,0.0,False,False,,,,False
+589,CAX,Ariidae,Sea catfishes NEI,False,2,2,0.0,False,False,,,,False
+590,EPY,Epinephelus cyanopodus,Speckled blue grouper,True,1,1,0.0,False,False,,,,False
+591,SCR,Maja squinado,Spinous spider crab,True,6,6,0.0,False,False,,,,False
+592,NGY,Turrum gymnostethus,Bludger,True,1,1,0.0,False,False,,,,False
+593,HON,Chondrostoma nasus,Common nase,True,10,10,0.0,False,False,,,,False
+594,PKF,Plectorhinchus schotaf,Minstrel sweetlips,True,1,1,0.0,False,False,,,,False
+595,NXU,Caranx lugubris,Black jack,True,1,1,0.0,False,False,,,,False
+596,TCS,Catlocarpio siamensis,Giant barb,True,1,1,0.0,False,False,,,,False
+597,KYC,Kyphosus cinerascens,Blue sea chub,True,1,1,0.0,False,False,,,,False
+598,TYT,Thynnichthys thynnoides,,True,1,1,0.0,False,False,,,,False
+599,NGS,Platycaranx malabaricus,Malabar trevally,True,2,2,0.0,False,False,,,,False
+600,APE,Acipenser stellatus,Starry sturgeon,True,15,15,0.0,True,False,no match (exact name and WoRMS tried),,,False
+601,PMW,Palaemon paucidens,Lake prawn,True,1,1,0.0,False,False,,,,False
+602,BCL,Saxidomus gigantea,Butter clam,True,37,37,0.0,True,False,no match (exact name and WoRMS tried),,,False
+603,EEC,Epinephelus maculatus,Highfin grouper,True,1,1,0.0,False,False,,,,False
+604,EMW,Plectropomus oligacanthus,Highfin coralgrouper,True,1,1,0.0,False,False,,,,False
+605,KUE,Actinopyga echinites,Deep-water redfish,True,1,1,0.0,False,False,,,,False
+606,CXT,Caranx bucculentus,Bluespotted trevally,True,1,1,0.0,False,False,,,,False
+607,LOK,Panulirus homarus,Scalloped spiny lobster,True,1,1,0.0,False,False,,,,False
+608,NUT,Panulirus interruptus,Mexican spiny lobster,True,2,2,0.0,False,False,,,,False
+609,TEU,Terapon puta,Small-scaled terapon,True,1,1,0.0,False,False,,,,False
+610,AAB,Acanthopagrus bifasciatus,Twobar seabream,True,3,3,0.0,False,False,,,,False
+611,FIA,Cyprinus intha,,True,2,2,0.0,False,False,,,,False
+612,DEK,Cichla monoculus,,True,1,1,0.0,False,False,,,,False
+613,SNC,Lutjanus purpureus,Southern red snapper,True,2,2,0.0,False,False,,,,False
+614,RAZ,Solen spp,Solen razor clams NEI,False,17,17,0.0,True,False,,,,False
+615,PST,Penaeus setiferus,Northern white shrimp,True,3,3,0.0,False,True,exact name,WSHRIMPGM,,False
+616,SBR,Pagellus bogaraveo,Blackspot seabream,True,18,18,0.0,True,False,no match (exact name and WoRMS tried),,,False
+617,SVS,Salvethymus svetovidovi,Long-finned charr,True,1,1,0.0,False,False,,,,False
+618,SQY,Squillidae,Squillids NEI,False,1,1,0.0,False,False,,,,False
+619,DEC,Dentex dentex,Common dentex,True,19,19,0.0,True,False,no match (exact name and WoRMS tried),,,False
+620,HQW,Chlorella vulgaris,Green microalga (Chrorella vulgaris),True,6,6,0.0,False,False,,,,False
+621,TZZ,Tetraselmis spp,,False,1,1,0.0,False,False,,,,False
+622,ONA,Oncorhynchus aguabonita,Golden trout,True,5,5,0.0,False,False,,,,False
+623,OCZ,Octopus spp,Octopuses NEI,False,25,25,0.0,True,False,,,,False
+624,MCA,Macquaria ambigua,Golden perch,True,19,19,0.0,True,False,no match (exact name and WoRMS tried),,,False
+625,FSV,Asaphis violascens,Pacific asaphis,True,5,5,0.0,False,False,,,,False
+626,UDF,Pseudoplatystoma fasciatum,Barred sorubim,True,15,15,0.0,True,False,no match (exact name and WoRMS tried),,,False
+627,AAT,Anguilla bicolor,Indonesian shortfin eel,True,9,9,0.0,False,False,,,,False
+628,UNI,Dunaliella salina,,True,3,3,0.0,False,False,,,,False
+629,BMK,Bolbometopon muricatum,Green humphead parrotfish,True,5,5,0.0,False,False,,,,False
+630,CGX,Carangidae,Carangids NEI,False,1,1,0.0,False,False,,,,False
+631,VSC,Mimachlamys varia,Variegated scallop,True,8,8,0.0,False,False,,,,False
+632,AGP,Agrostichthys parkeri,Streamer fish,True,1,1,0.0,False,False,,,,False
+633,SJA,Pecten jacobaeus,Great Mediterranean scallop,True,6,6,0.0,False,False,,,,False
+634,OYR,Crassostrea corteziensis,Cortez oyster,True,21,21,0.0,True,False,no match (exact name and WoRMS tried),,,False
+635,AAR,Anguilla reinhardtii,Speckled longfin eel,True,4,4,0.0,False,False,,,,False
+636,EQE,Ensis ensis,Pod razor shell,True,9,9,0.0,False,False,,,,False
+637,HIP,Hippopus hippopus,Bear paw clam,True,14,14,0.0,False,False,,,,False
+638,UOS,Turbo setosus,Rough turban,True,4,4,0.0,False,False,,,,False
+639,DKC,Tridacna crocea,Crocus giant clam,True,11,11,0.0,False,False,,,,False
+640,EWL,Epinephelus tukula,Potato grouper,True,2,2,0.0,False,False,,,,False
+641,COO,Aliger gigas,Queen conch,True,30,30,0.0,True,False,no match (exact name and WoRMS tried),,,False
+642,IUU,Siganus sutor,Shoemaker spinefoot,True,5,5,0.0,False,False,,,,False
+643,TDD,Tridacna derasa,Smooth giant clam,True,20,20,0.0,True,False,no match (exact name and WoRMS tried),,,False
+644,BKR,Macrobrachium lar,Monkey river prawn,True,8,8,0.0,False,False,,,,False
+645,PLR,Prochilodus reticulatus,Netted prochilod,True,19,19,0.0,True,False,no match (exact name and WoRMS tried),,,False
+646,SFI,Salmo ischchan,Sevan trout,True,4,4,0.0,False,False,,,,False
+647,MSR,Mytilus platensis,River Plata mussel,True,21,21,0.0,True,False,no match (exact name and WoRMS tried),,,False
+648,EPR,Epinephelus areolatus,Areolate grouper,True,25,25,0.0,True,False,no match (exact name and WoRMS tried),,,False
+649,KTG,Cerastoderma glaucum,Olive green cockle,True,1,1,0.0,False,False,,,,False
+650,CRG,Carcinus maenas,Green crab,True,6,6,0.0,False,False,,,,False
+651,CLO,Cichla ocellaris,Peacock cichlid,True,1,1,0.0,False,False,,,,False
+652,PAL,Palaemonidae,Palaemonid shrimps NEI,False,28,28,0.0,True,False,,,,False
+653,BFP,Boleophthalmus pectinirostris,Great blue spotted mudskipper,True,33,33,0.0,True,False,no match (exact name and WoRMS tried),,,False
+654,SBP,Pagrus spp,Pargo breams NEI,False,6,6,0.0,False,False,,,,False
+655,UDX,Trochita spp,,False,1,1,0.0,False,False,,,,False
+656,BSE,Dicentrarchus spp,Seabasses NEI,False,8,8,0.0,False,False,,,,False
+657,KQR,Caulerpa racemosa,Coarse seagrape,True,2,2,0.0,False,False,,,,False
+658,MAL,Lutjanus malabaricus,Malabar blood snapper,True,1,1,0.0,False,False,,,,False
+659,SRG,Diplodus spp,Sargo breams NEI,False,13,13,0.0,False,False,,,,False
+660,CTC,Sepia officinalis,Common cuttlefish,True,10,10,0.0,False,False,,,,False
+661,PAC,Pagellus erythrinus,Common pandora,True,16,16,0.0,True,False,no match (exact name and WoRMS tried),,,False
+662,SRI,Siganus rivulatus,Marbled spinefoot,True,8,8,0.0,False,False,,,,False
+663,SOY,Planiliza haematocheilus,So-iny (redlip) mullet,True,16,16,0.0,True,False,no match (exact name and WoRMS tried),,,False
+664,LZV,Ellochelon vaigiensis,Squaretail mullet,True,49,22,0.0,True,False,no match (exact name and WoRMS tried),,,False
+665,AER,Andinoacara rivulatus,Green terror,True,11,11,0.0,False,False,,,,False
+666,ATB,Atherina boyeri,Big-scale sand smelt,True,6,6,0.0,False,False,,,,False
+667,SNE,Concholepas concholepas,False abalone,True,5,5,0.0,False,False,,,,False
+668,REP,Penaeus penicillatus,Redtail prawn,True,26,26,0.0,True,False,no match (exact name and WoRMS tried),,,False
+669,OCT,Octopodidae,"Octopuses, etc. NEI",False,10,1,0.0,False,False,,,,False
+670,SIL,Atherinidae,Silversides(=Sand smelts) NEI,False,31,31,0.0,True,False,,,,False
+671,DRU,Sciaena spp,Sciaenas NEI,False,4,4,0.0,False,False,,,,False
+672,ABK,Blicca bjoerkna,White bream,True,10,10,0.0,False,False,,,,False
+673,GPA,Gobiidae,Gobies NEI,False,15,15,0.0,True,False,,,,False
+674,FLE,Platichthys flesus,European flounder,True,7,7,0.0,False,False,,,,False
+675,KDM,Chondracanthus chamissoi,,True,3,3,0.0,False,False,,,,False
+676,CDX,Sciaenidae,"Croakers, drums NEI",False,15,15,0.0,True,False,,,,False
+677,COZ,Cardiidae,Cockles NEI,False,14,14,0.0,False,False,,,,False
+678,TQU,Tresus nuttallii,Pacific horse clam,True,13,13,0.0,False,False,,,,False
+679,PWG,Psammoperca waigiensis,Waigieu seaperch,True,3,3,0.0,False,False,,,,False
+680,LHI,Lethrinus miniatus,Trumpet emperor,True,8,8,0.0,False,False,,,,False
+681,MAB,Mycteroperca bonaci,Black grouper,True,1,1,0.0,False,True,exact name,BLACKGROUPERGMSATL,,False
+682,URM,Paracentrotus lividus,Stony sea urchin,True,6,6,0.0,False,False,,,,False
+683,HVW,Hoplias spp,,False,2,2,0.0,False,False,,,,False
+684,UBS,Umbrina spp,Drums NEI,False,10,10,0.0,False,False,,,,False
+685,RHP,Palmaria palmata,Dulse,True,2,2,0.0,False,False,,,,False
+686,OBN,Scrobicularia plana,Peppery furrow,True,4,4,0.0,False,False,,,,False
+687,RFR,Rutilus frisii,Kutum,True,2,2,0.0,False,False,,,,False
+688,LEW,Leuciscus spp,Chubs NEI,False,4,4,0.0,False,False,,,,False
+689,PAA,Palaemon adspersus,Baltic prawn,True,6,6,0.0,False,False,,,,False
+690,PCL,Pacifastacus leniusculus,Signal crayfish,True,21,21,0.0,True,False,no match (exact name and WoRMS tried),,,False
+691,CVJ,Caranx hippos,Crevalle jack,True,6,6,0.0,False,False,,,,False
+692,EPT,Epinephelus tauvina,Greasy grouper,True,42,28,0.0,True,False,no match (exact name and WoRMS tried),,,False
+693,HRF,Chaetodipterus faber,Atlantic spadefish,True,4,4,0.0,False,False,,,,False
+694,OIA,Anostomoides atrianalis,,True,15,15,0.0,True,False,no match (exact name and WoRMS tried),,,False
+695,BXN,Brycon hilarii,,True,14,14,0.0,False,False,,,,False
+696,PXR,Pomoxis annularis,White crappie,True,10,10,0.0,False,False,,,,False
+697,HSL,Hypostomus plecostomus,Suckermouth catfish,True,3,3,0.0,False,False,,,,False
+698,CTB,Diplodus vulgaris,Common two-banded seabream,True,10,10,0.0,False,False,,,,False
+699,BAX,Paralichthys spp,Bastard halibuts NEI,False,4,4,0.0,False,False,,,,False
+700,BBU,Labeobarbus altianalis,Ripon barbel,True,2,2,0.0,False,False,,,,False
+701,LOC,Labeo victorianus,Ningu,True,2,2,0.0,False,False,,,,False
+702,CHK,Vieja maculicauda,Blackbelt cichlid,True,16,16,0.0,True,False,no match (exact name and WoRMS tried),,,False
+703,GTA,Gasterosteus aculeatus,Three-spined stickleback,True,5,5,0.0,False,False,,,,False
+704,FSC,Pelecus cultratus,Sichel,True,3,3,0.0,False,False,,,,False
+705,POL,Pollachius pollachius,Pollack,True,4,4,0.0,False,False,,,,False
+706,TIP,Penaeus semisulcatus,Green tiger prawn,True,2,2,0.0,False,True,exact name,GTPRAWNNAUST,,False
+707,VIV,Vimba vimba,Vimba bream,True,1,1,0.0,False,False,,,,False
+708,APN,Acipenser transmontanus,White sturgeon,True,1,1,0.0,False,False,,,,False
+709,ELU,Anguilla australis,Short-finned eel,True,25,25,0.0,True,False,no match (exact name and WoRMS tried),,,False
+710,AKS,Acetes japonicus,Akiami paste shrimp,True,36,25,0.0,True,False,no match (exact name and WoRMS tried),,,False
+711,IGV,Siganus javus,Streaked spinefoot,True,1,1,0.0,False,False,,,,False
+712,ASR,Asparagopsis spp,Harpoon seaweeds,False,13,13,0.0,False,False,,,,False
+713,TDG,Tridacna gigas,Giant clam,True,16,16,0.0,True,False,no match (exact name and WoRMS tried),,,False
+714,MLB,Acanthopagrus berda,Goldsilk seabream,True,8,8,0.0,False,False,,,,False
+715,SWM,Portunidae,"Swimming crabs, etc. NEI",False,5,5,0.0,False,False,,,,False
+716,LVG,Lutjanus goldiei,Papuan black snapper,True,5,5,0.0,False,False,,,,False
+717,HEB,Heterobranchus bidorsalis,African catfish,True,10,10,0.0,False,False,,,,False
+718,HAD,Melanogrammus aeglefinus,Haddock,True,4,4,0.0,False,True,exact name,HAD4X5Y;HAD5Y;HADGB;HADICE;HADIS;HADNEAR;HADVIIb-k,HADICE;HADIS;HADNEAR;HADVIIb-k,False
+719,ATK,Pleurogrammus azonus,Okhotsk atka mackerel,True,5,5,0.0,False,False,,,,False
+720,LJB,Lutjanus bohar,Two-spot red snapper,True,1,1,0.0,False,False,,,,False
+721,YKN,Pyropia columbina,,True,3,3,0.0,False,False,,,,False
+722,BSB,Centropristis striata,Black seabass,True,2,2,0.0,False,True,exact name,BSBASSMATLC;BSBASSSATL,,False
+723,FBR,Abramis spp,Freshwater breams NEI,False,4,4,0.0,False,False,,,,False
+724,CFS,Clarias fuscus,Hong Kong catfish,True,32,13,0.0,True,False,no match (exact name and WoRMS tried),,,False
+725,GRO,Actinopterygii,Groundfishes NEI,False,6,6,0.0,False,False,,,,False
+726,MAX,Scombridae,Mackerels NEI,False,2,2,0.0,False,False,,,,False
+727,SBM,Sorubim lima,Duckbill catfish,True,6,6,0.0,False,False,,,,False
+728,CBM,Sciaena umbra,Brown meagre,True,2,2,0.0,False,False,,,,False
+729,RHI,Labeo spp,Rhinofishes NEI,False,10,10,0.0,False,False,,,,False
+730,CAA,Anarhichas lupus,Atlantic wolffish,True,1,1,0.0,False,True,exact name,AWOLF5YZ,,False
+731,CAS,Anarhichas minor,Spotted wolffish,True,1,1,0.0,False,False,,,,False
+732,FAG,Protapes gallus,Rooster venus,True,3,3,0.0,False,False,,,,False
+733,PER,Littorina spp,Periwinkles NEI,False,13,13,0.0,False,False,,,,False
+734,FGX,Gobiidae,Freshwater gobies NEI,False,6,6,0.0,False,False,,,,False
+735,CON,Strombus spp,Stromboid conchs NEI,False,15,15,0.0,True,False,,,,False
+736,TOS,Turbo cornutus,Horned turban,True,4,4,0.0,False,False,,,,False
+737,NUJ,Panulirus japonicus,Japanese spiny lobster,True,26,18,0.0,True,False,no match (exact name and WoRMS tried),,,False
+738,GEL,Gelidium spp,Gelidium seaweeds,False,12,12,0.0,False,False,,,,False
+739,DON,Donax spp,Donax clams,False,3,3,0.0,False,False,,,,False
+740,SVE,Chamelea gallina,Striped venus,True,3,3,0.0,False,False,,,,False
+741,ENJ,Evynnis tumifrons,Crimson seabream,True,22,12,0.0,True,False,no match (exact name and WoRMS tried),,,False
+742,DPC,Muraenesox cinereus,Daggertooth pike conger,True,1,1,0.0,False,False,,,,False
+743,VNR,Polititapes rhomboides,Banded carpet shell,True,4,4,0.0,False,False,,,,False
+744,OYX,Ostrea spp,Flat oysters NEI,False,9,9,0.0,False,False,,,,False
+745,MOD,Modiolus spp,Horse mussels NEI,False,28,14,0.0,True,False,,,,False
+746,YBB,Serranochromis robustus,Yellow-belly bream,True,1,1,0.0,False,False,,,,False
+747,SOP,Penaeus notialis,Southern pink shrimp,True,1,1,0.0,False,False,,,,False
+748,CRW,Palinurus spp,Palinurid spiny lobsters NEI,False,4,4,0.0,False,False,,,,False
+749,BLL,Scophthalmus rhombus,Brill,True,2,2,0.0,False,False,,,,False
+750,PRC,Percoidei (Perciformes),Percoids NEI,False,1,1,0.0,False,False,,,,False
+751,EPA,Epinephelus akaara,Hong Kong grouper,True,26,12,0.0,True,False,no match (exact name and WoRMS tried),,,False
+752,FLF,Cantherhines (=Navodon) spp,Filefishes NEI,False,45,11,0.0,True,False,,,,False
+753,ICH,Ichthyoelephas humeralis,,True,5,5,0.0,False,False,,,,False
+754,MOJ,Gerres spp,Mojarras(=Silver-biddies) NEI,False,1,1,0.0,False,False,,,,False
+755,SCT,Scatophagus spp,Scats,False,4,4,0.0,False,False,,,,False
+756,SSC,Pecten fumatus,Southern Australia scallop,True,3,3,0.0,False,False,,,,False
+757,TPS,Ruditapes spp,Carpet shells NEI,False,6,6,0.0,False,False,,,,False
+758,OYS,Saccostrea glomerata,Sydney cupped oyster,True,34,9,0.0,False,False,,,,False
+759,SSR,Pyura stolonifera,Red bait,True,5,5,0.0,False,False,,,,False
+760,BLU,Pomatomus saltatrix,Bluefish,True,1,1,0.0,False,True,exact name,BLUEFISHATLC,,False
+761,MAG,Mactra glabrata,Smooth mactra,True,6,6,0.0,False,False,,,,False
+762,CLN,Clarias anguillaris,Mudfish,True,4,4,0.0,False,False,,,,False
+763,MPM,Metapenaeus macleayi,Eastern school shrimp,True,7,7,0.0,False,False,,,,False
+764,PRB,Penaeus esculentus,Brown tiger prawn,True,4,4,0.0,False,True,exact name,BTSHRIMPNAUST,,False
+765,CST,Chrysichthys spp,Black catfishes NEI,False,1,1,0.0,False,False,,,,False
+766,ORC,Oncorhynchus spp,Pacific salmons NEI,False,1,1,0.0,False,False,,,,False
+767,PNP,Penaeus plebejus,Eastern king prawn,True,3,3,0.0,False,False,,,,False
+768,GAZ,Portunus trituberculatus,Gazami crab,True,8,0,0.0,False,False,,,,False
+769,VLO,Palinuridae,Spiny lobsters NEI,False,10,0,0.0,False,False,,,,False

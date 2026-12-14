@@ -186,3 +186,23 @@ Estimation, projection, scenarios, uncertainty and the rules for P1 to P4 are th
 applied to the species admitted by this entry. Their results carry the label "exploratory"
 wherever they appear, including the abstract and the conclusion, which state the registered
 result first.
+
+## 14 December 2026: record of the exploratory run (no new decision)
+
+- Code fix in the registered part 2, found while preparing this run: the Norwegian tables list
+  turbot as "Piggvar", and that name had been left out, so turbot's share in Norwegian vessel
+  groups was read as zero. With the name, its highest share in any group and year is 1%, so no
+  outcome of the registered rule changes. `pap/inclusion_2026-12-08.csv` is kept as it was
+  committed; `data/derived/inclusion_part2.csv` is the rerun with the name. Every species name
+  in the 2009-2025 tables was listed and checked against the candidates; tunas appear only as a
+  group, which is not assigned to a species.
+- The rule with the change of the entry above was run for all 769 items
+  (`code/01x_inclusion_exploratory.py`, `code/01x_inclusion_final.py`). Part 1 admits 21 items,
+  4 of them through an ICES management target (European seabass, turbot, Atlantic cod, common
+  sole). Criteria (iii) and (iv-b) leave European seabass, Atlantic bluefin tuna, Atlantic cod and
+  common sole. Criterion (i), from the FAO fact sheets quoted in
+  `data/derived/criterion_i_v.csv`, admits seabass, cod and sole, whose seed comes from
+  hatcheries (sole broodstock is caught in the wild and spawns in captivity), and excludes bluefin
+  tuna, as in the registered run.
+- Result, in `pap/inclusion_exploratory_2026-12-14.csv`: European seabass, Atlantic cod and
+  common sole. No price or cost series had been opened when this file was written.

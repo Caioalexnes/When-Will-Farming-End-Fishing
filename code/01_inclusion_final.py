@@ -46,8 +46,13 @@ def main(date):
     d[["included", "reason"]] = d.apply(lambda r: pd.Series(outcome(r)), axis=1)
     for c in ("iii", "iv_b"):
         d[c] = d[c].map({True: "pass", False: "fail"}).where(d["pass_part1"], "not evaluated")
+    # (i) and (v) were checked by hand only for items that passed (iii) and (iv-b); the hand file
+    # also holds checks made for the exploratory analysis, which do not belong here.
+    reached = d["pass_part1"] & (d["iii"] == "pass") & (d["iv_b"] == "pass")
     for c in ("i_result", "v_result"):
-        d[c] = d[c].fillna("not evaluated")
+        d[c] = d[c].where(reached, "not evaluated")
+    for c in ("i_source", "v_source", "i_quote"):
+        d[c] = d[c].where(reached)
     out = config.PAP / f"inclusion_{date}.csv"
     d.to_csv(out, index=False)
     print(out.name, "items:", len(d), "included:", (d["included"] == "pass").sum())
